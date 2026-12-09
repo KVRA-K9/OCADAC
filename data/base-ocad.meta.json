@@ -1,10 +1,10 @@
 {
-  "arquivoFonte": "OCAD_Orcamento_Crianca_Adolescente-2776-20261207.xls",
+  "arquivoFonte": "OCAD_Orcamento_Crianca_Adolescente-2776-20261209.xls",
   "origem": "SICAF/SEFAZ — Relatório OCAD (app.wprelocad)",
   "origemTipo": "sicaf",
-  "dataArquivo": "2026-12-07",
-  "geradoEm": "2026-12-07",
-  "atualizadoEm": "2026-12-07T07:35:55-05:00",
+  "dataArquivo": "2026-12-09",
+  "geradoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-09T10:42:49-05:00",
   "mesReferencia": 12,
   "anos": [
     2026
@@ -16,22 +16,22 @@
   "totais": {
     "dotacaoInicial": 4742429246.81,
     "ocadInicial": 3250119500.54,
-    "ocadAtualizado": 3407547271.97,
-    "ocadEmpenhado": 3122392983.42,
-    "ocadLiquidado": 2989656972.94,
-    "ocadPago": 2874559575.72,
-    "ocadDisponivel": 417890299.03
+    "ocadAtualizado": 3425174045.36,
+    "ocadEmpenhado": 3145667723.62,
+    "ocadLiquidado": 3010121401.32,
+    "ocadPago": 2892430313.38,
+    "ocadDisponivel": 415052644.04
   },
   "porClassificacao": {
     "Não exclusivo": {
       "acoes": 98,
       "ocadInicial": 839424232.26,
-      "ocadLiquidado": 854011455.97
+      "ocadLiquidado": 855059853.27
     },
     "Exclusivo": {
       "acoes": 40,
       "ocadInicial": 2410695268.28,
-      "ocadLiquidado": 2135645516.97
+      "ocadLiquidado": 2155061548.05
     }
   }
 }
