@@ -19,6 +19,7 @@ $RunnerVbs = Join-Path $RunnerDir "runner-ocad-sicaf.vbs"
 $RepoDir = "C:\Users\vinicius.farias\Desktop\Projeto_OCAD"
 $LogFile = Join-Path $RunnerDir "atualizacao-ao-ligar.log"
 $StampFile = Join-Path $RunnerDir "ultima-atualizacao-sucesso.txt"
+$AlertStampFile = Join-Path $RunnerDir "ultimo-alerta-falha.txt"
 
 # Garante git e node no PATH mesmo quando iniciado pelo Agendador de Tarefas
 $ExtraPaths = @(
@@ -53,6 +54,66 @@ function Invoke-Git {
   } finally {
     $ErrorActionPreference = $prevPref
   }
+}
+
+function Show-AlertaWindows {
+  param(
+    [string]$Titulo,
+    [string]$Mensagem,
+    [string]$HojeStr
+  )
+
+  try {
+    if (Test-Path $AlertStampFile) {
+      $ultimoAlerta = (Get-Content -Path $AlertStampFile -ErrorAction SilentlyContinue | Select-Object -First 1)
+      if ($ultimoAlerta -and $ultimoAlerta.Trim() -eq $HojeStr) {
+        return
+      }
+    }
+
+    Set-Content -Path $AlertStampFile -Value $HojeStr -Encoding ASCII
+
+    $tituloB64 = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($Titulo))
+    $msgB64 = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($Mensagem))
+    $cmd = @"
+Add-Type -AssemblyName System.Windows.Forms
+`$t = [Text.Encoding]::Unicode.GetString([Convert]::FromBase64String('$tituloB64'))
+`$m = [Text.Encoding]::Unicode.GetString([Convert]::FromBase64String('$msgB64'))
+`$owner = New-Object System.Windows.Forms.Form -Property @{ TopMost = `$true; ShowInTaskbar = `$false }
+[System.Windows.Forms.MessageBox]::Show(`$owner, `$m, `$t, [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Warning) | Out-Null
+`$owner.Dispose()
+"@
+    $encoded = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($cmd))
+    Start-Process -FilePath "powershell.exe" -ArgumentList "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -EncodedCommand $encoded" | Out-Null
+  } catch {
+    Write-Log "Aviso: nao foi possivel exibir alerta visual: $($_.Exception.Message)"
+  }
+}
+
+function Get-MotivoFalhaWorkflow {
+  param(
+    [long]$RunId,
+    [hashtable]$Headers
+  )
+
+  try {
+    $jobsResp = Invoke-RestMethod -Uri "https://api.github.com/repos/$RepoOwner/$RepoName/actions/runs/$RunId/jobs" -Headers $Headers -TimeoutSec 20
+    $jobFalho = $jobsResp.jobs | Where-Object { $_.conclusion -eq "failure" } | Select-Object -First 1
+    if (-not $jobFalho) { return $null }
+
+    $logResp = Invoke-WebRequest -Uri "https://api.github.com/repos/$RepoOwner/$RepoName/actions/jobs/$($jobFalho.id)/logs" -Headers $Headers -UseBasicParsing -TimeoutSec 30
+    $conteudo = $logResp.Content
+    if ($conteudo -match "Exerc.+?ativo no SICAF \((\d{4})\) diverge do solicitado \((\d{4})\)") {
+      return @{
+        Tipo = "exercicio_divergente"
+        Ativo = $Matches[1]
+        Solicitado = $Matches[2]
+      }
+    }
+  } catch {
+    Write-Log "Aviso: nao foi possivel inspecionar o log da execucao #${RunId}: $($_.Exception.Message)"
+  }
+  return $null
 }
 
 # Limita o tamanho do log a ~1 MB
@@ -159,6 +220,7 @@ try {
     if ($runOk) {
       Write-Log "Execucao #$($runOk.id) ja concluida com sucesso hoje. Sincronizando repositorio local."
       Set-Content -Path $StampFile -Value $hojeStr -Encoding ASCII
+  Remove-Item -Path $AlertStampFile -ErrorAction SilentlyContinue
       $runAlvo = $runOk
     }
   }
@@ -203,10 +265,20 @@ try {
 
   Write-Log "Execucao #$($runAlvo.id) finalizada com conclusion=$($runAlvo.conclusion)."
   if ($runAlvo.conclusion -ne "success") {
+    $motivo = Get-MotivoFalhaWorkflow -RunId $runAlvo.id -Headers $headers
+    if ($motivo -and $motivo.Tipo -eq "exercicio_divergente") {
+      $msgAlerta = "A atualizacao automatica do OCAD falhou porque o exercicio ativo no SICAF esta em $($motivo.Ativo) (esperado: $($motivo.Solicitado)).`r`n`r`nAcesse o SICAF-AC, troque o exercicio no topo para $($motivo.Solicitado) e execute novamente."
+      Write-Log "Motivo identificado: exercicio ativo no SICAF ($($motivo.Ativo)) diverge do solicitado ($($motivo.Solicitado)). Exibindo alerta visual."
+      Show-AlertaWindows -Titulo "OCAD - Alterar exercicio no SICAF" -Mensagem $msgAlerta -HojeStr $hojeStr
+    } else {
+      $msgAlerta = "A atualizacao automatica do OCAD falhou (execucao #$($runAlvo.id), resultado: $($runAlvo.conclusion)).`r`n`r`nConsulte o log em:`r`n$LogFile"
+      Show-AlertaWindows -Titulo "OCAD - Falha na atualizacao automatica" -Mensagem $msgAlerta -HojeStr $hojeStr
+    }
     throw "Execucao #$($runAlvo.id) falhou (conclusion=$($runAlvo.conclusion))."
   }
 
   Set-Content -Path $StampFile -Value $hojeStr -Encoding ASCII
+  Remove-Item -Path $AlertStampFile -ErrorAction SilentlyContinue
 
   # Atualiza o repositorio local usado pelo localhost se estiver limpo
   if (Test-Path $RepoDir) {
