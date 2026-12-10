@@ -20,12 +20,14 @@ export const pt = {
   cadeiaExecucaoTitulo: "Cadeia de execução da despesa",
   cadeiaExecucaoDica:
     "Do orçamento inicial ao valor efetivamente pago. Os percentuais são calculados sobre o orçamento atualizado.",
+  cadeiaExecucaoReferencia: "valor de referência",
   infoGrafico: "Informação sobre o gráfico",
   infoCardsUnidade: "Informação sobre os cards de unidade",
-  distribuicaoEixoTitulo: "Distribuição por Eixo Temático",
+  distribuicaoEixoTitulo:
+    "Distribuição por Eixo Temático Referente ao Orçamento Inicial",
   distribuicaoEixoDica:
     "Valores baseados no Orçamento Inicial previsto para o exercício, distribuídos pelos eixos temáticos.",
-  composicaoOcadTitulo: "Composição do Orçamento Criança e Adolescente - OCAD",
+  composicaoOcadTitulo: "Quantidade de Ações por Classificação de Gastos",
   composicaoOcadDica:
     "Quantidade de ações exclusivas e não exclusivas por secretaria.",
   exclusivoPorEixoTitulo: "Exclusivo x Não Exclusivo por eixo",
@@ -70,12 +72,13 @@ export const en: typeof pt = {
   cadeiaExecucaoTitulo: "Expenditure execution chain",
   cadeiaExecucaoDica:
     "From initial budget to amount actually paid. Percentages are calculated against the updated budget.",
+  cadeiaExecucaoReferencia: "reference value",
   infoGrafico: "Chart information",
   infoCardsUnidade: "Information on budget unit cards",
-  distribuicaoEixoTitulo: "Distribution by Thematic Axis",
+  distribuicaoEixoTitulo: "Distribution by Thematic Axis based on the initial budget",
   distribuicaoEixoDica:
     "Amounts based on the Initial Budget projected for the fiscal year, distributed across thematic axes.",
-  composicaoOcadTitulo: "Composition of the Child and Adolescent Budget - OCAD",
+  composicaoOcadTitulo: "Number of Actions by Expenditure Classification",
   composicaoOcadDica:
     "Number of exclusive and non-exclusive actions by secretariat.",
   exclusivoPorEixoTitulo: "Exclusive vs. Non-exclusive by axis",

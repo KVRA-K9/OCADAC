@@ -8,6 +8,7 @@ import {
   BarChart,
   CartesianGrid,
   Cell,
+  LabelList,
   Legend,
   Line,
   LineChart,
@@ -111,7 +112,10 @@ export function CadeiaExecucaoChart({ totais }: { totais: ValoresOrcamentarios }
   const dados = CADEIA_EXECUCAO.map((key) => ({
     estagio: rotulosEstagio[key],
     valor: totais[key],
-    pct: base > 0 ? (totais[key] / base) * 100 : 0,
+    rotulo:
+      base > 0 && key === "ocadAtualizado"
+        ? t.painel.cadeiaExecucaoReferencia
+        : base > 0 ? `${((totais[key] / base) * 100).toFixed(1)}%` : "—",
     cor: SERIES_COLORS[key],
   }));
 
@@ -120,7 +124,7 @@ export function CadeiaExecucaoChart({ totais }: { totais: ValoresOrcamentarios }
       <BarChart
         data={dados}
         layout="vertical"
-        margin={{ top: 8, right: 64, left: 8, bottom: 0 }}
+        margin={{ top: 8, right: 108, left: 8, bottom: 0 }}
         barCategoryGap="24%"
       >
         <CartesianGrid strokeDasharray="3 3" horizontal={false} stroke="var(--border)" />
@@ -152,14 +156,13 @@ export function CadeiaExecucaoChart({ totais }: { totais: ValoresOrcamentarios }
           maxBarSize={38}
           isAnimationActive
           animationDuration={900}
-          label={{
-            position: "right",
-            fontSize: 11,
-            fill: "var(--muted-foreground)",
-            formatter: (v: unknown) =>
-              base > 0 ? `${((Number(v) / base) * 100).toFixed(1)}%` : "—",
-          }}
         >
+          <LabelList
+            dataKey="rotulo"
+            position="right"
+            fontSize={11}
+            fill="var(--muted-foreground)"
+          />
           {dados.map((d, i) => (
             <Cell key={i} fill={d.cor} />
           ))}
