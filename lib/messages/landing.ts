@@ -4,6 +4,7 @@ export const pt = {
     eixos: "Eixos",
     baseLegal: "Base Legal",
     relatorios: "Relatórios",
+    noticias: "Notícias",
     acessarPainel: "Acessar painel",
     abrirMenu: "Abrir menu",
     paginaOficialSeplan: "Seplan/AC - Página oficial",
@@ -45,6 +46,14 @@ export const pt = {
     baixarPdf: "Baixar PDF",
     publicadosEm: "Relatórios Publicados em",
   },
+  noticias: {
+    titulo: "Notícias sobre o OCAD",
+    subtitulo:
+      "Histórico de matérias oficiais sobre o Orçamento Criança e Adolescente publicadas na Agência de Notícias do Acre.",
+    anterior: "Notícias anteriores",
+    proxima: "Próximas notícias",
+    lerMateria: "Ler matéria completa",
+  },
   cta: {
     titulo: "Explore os dados do OCAD",
     descricao:
@@ -59,6 +68,7 @@ export const pt = {
     painelInterativo: "Painel interativo",
     sobreOcad: "Sobre o OCAD",
     relatorios: "Relatórios",
+    noticias: "Notícias",
     institucional: "Institucional",
     linkSeplan: "Seplan/AC",
     linkTransparencia: "Portal da Transparência",
@@ -77,6 +87,7 @@ export const en: typeof pt = {
     eixos: "Thematic Axes",
     baseLegal: "Legal Framework",
     relatorios: "Reports",
+    noticias: "News",
     acessarPainel: "Access Dashboard",
     abrirMenu: "Open menu",
     paginaOficialSeplan: "SEPLAN/AC - Official website",
@@ -118,6 +129,14 @@ export const en: typeof pt = {
     baixarPdf: "Download PDF",
     publicadosEm: "Reports published on",
   },
+  noticias: {
+    titulo: "OCAD News",
+    subtitulo:
+      "Historical archive of official articles on Acre's Child and Adolescent Budget published on Agência de Notícias do Acre.",
+    anterior: "Previous articles",
+    proxima: "Next articles",
+    lerMateria: "Read full article",
+  },
   cta: {
     titulo: "Explore OCAD Data",
     descricao:
@@ -132,6 +151,7 @@ export const en: typeof pt = {
     painelInterativo: "Interactive dashboard",
     sobreOcad: "About OCAD",
     relatorios: "Reports",
+    noticias: "News",
     institucional: "Institutional",
     linkSeplan: "SEPLAN/AC",
     linkTransparencia: "Transparency Portal",

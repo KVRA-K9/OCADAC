@@ -84,6 +84,12 @@ export function LandingFooter() {
             >
               {t.landing.footer.relatorios}
             </Link>
+            <Link
+              href="/#noticias"
+              className="text-sm text-foreground hover:text-primary"
+            >
+              {t.landing.footer.noticias}
+            </Link>
           </div>
 
           <div className="flex flex-col gap-2">

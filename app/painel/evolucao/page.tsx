@@ -19,6 +19,8 @@ import { PageHeader } from "@/components/dashboard/page-header";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { serieExecucao } from "@/data/historico";
 import { NotaBase } from "@/components/dashboard/nota-base";
+import { EvolucaoMensal } from "@/components/dashboard/evolucao-mensal";
+import { EvolucaoOrgao } from "@/components/dashboard/evolucao-orgao";
 import { useFormat, useLocale, useT } from "@/lib/i18n";
 import { getRotulosEstagio } from "@/lib/estagios";
 
@@ -133,6 +135,8 @@ export default function EvolucaoPage() {
     formatData,
   } = useFormat();
   const rotulosEstagio = getRotulosEstagio(locale);
+
+  const [orgaoMensal, setOrgaoMensal] = React.useState<string>("todos");
 
   const primeiro = serieExecucao[0];
   const ultimo = serieExecucao[serieExecucao.length - 1];
@@ -348,6 +352,13 @@ export default function EvolucaoPage() {
           </div>
         </CardContent>
       </Card>
+
+      <EvolucaoMensal
+        orgaoSelecionado={orgaoMensal}
+        onOrgaoChange={setOrgaoMensal}
+      />
+
+      <EvolucaoOrgao />
 
       <NotaBase />
     </div>

@@ -41,6 +41,20 @@ export const pt = {
   semAcoesCategoria: "Sem ações nesta categoria.",
   fechar: "Fechar",
   ocadLiquidado: "OCAD Liquidado",
+  evolucaoMensalTitulo: "Evolução mensal (2025 × 2026)",
+  evolucaoMensalDica:
+    "Acompanhe o total geral ou selecione um órgão específico para comparar mês a mês entre 2025 e 2026.",
+  todosOrgaos: "Todos os órgãos",
+  filtrarOrgaoLabel: "Órgão",
+  modoComparativo: "2025 × 2026",
+  mesColuna: "Mês",
+  variacaoColuna: "Variação",
+  verTabelaMensal: "Ver tabela mensal",
+  ocultarTabelaMensal: "Ocultar tabela mensal",
+  evolucaoOrgaoTitulo: "Evolução por órgão (2025 × 2026)",
+  evolucaoOrgaoDica:
+    "Compare cada secretaria entre os dois exercícios e alterne entre os cinco estágios da despesa.",
+  execucaoEmAno: (ano: number, pct: string) => `Execução ${ano}: ${pct}`,
 };
 
 export const en: typeof pt = {
@@ -84,4 +98,18 @@ export const en: typeof pt = {
   semAcoesCategoria: "No actions in this category.",
   fechar: "Close",
   ocadLiquidado: "OCAD Settled",
+  evolucaoMensalTitulo: "Monthly evolution (2025 × 2026)",
+  evolucaoMensalDica:
+    "Track the overall total or select a specific agency to compare month-by-month across 2025 and 2026.",
+  todosOrgaos: "All agencies",
+  filtrarOrgaoLabel: "Agency",
+  modoComparativo: "2025 × 2026",
+  mesColuna: "Month",
+  variacaoColuna: "Change",
+  verTabelaMensal: "View monthly table",
+  ocultarTabelaMensal: "Hide monthly table",
+  evolucaoOrgaoTitulo: "Evolution by agency (2025 × 2026)",
+  evolucaoOrgaoDica:
+    "Compare each secretariat across the two fiscal years and switch between all five expenditure stages.",
+  execucaoEmAno: (ano, pct) => `${ano} execution: ${pct}`,
 };

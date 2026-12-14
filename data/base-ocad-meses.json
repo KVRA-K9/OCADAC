@@ -19,6 +19,71 @@
       "ocadLiquidado": 3021650830.01,
       "ocadPago": 2904439517.53,
       "ocadDisponivel": 408757401.66
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 503644099.37,
+        "ocadEmpenhado": 445893083.44,
+        "ocadLiquidado": 445884846.75,
+        "ocadPago": 445863713.71
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2438022287.39,
+        "ocadEmpenhado": 2231988966.16,
+        "ocadLiquidado": 2158840239.03,
+        "ocadPago": 2069562299.17
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 9698976.24,
+        "ocadEmpenhado": 9031801.18,
+        "ocadLiquidado": 8953155.62,
+        "ocadPago": 8672705.29
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 17730760.63,
+        "ocadEmpenhado": 17676945.25,
+        "ocadLiquidado": 15724322.42,
+        "ocadPago": 13420273.58
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 425482590.28,
+        "ocadEmpenhado": 398120988.81,
+        "ocadLiquidado": 372011022.5,
+        "ocadPago": 348647336.07
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 8801676.59,
+        "ocadEmpenhado": 6683776.87,
+        "ocadLiquidado": 3659153.3,
+        "ocadPago": 3511661.3
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 3499345,
+        "ocadEmpenhado": 1888829.81,
+        "ocadLiquidado": 1619562.13,
+        "ocadPago": 1424312.76
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21330903.58,
+        "ocadEmpenhado": 15784943.48,
+        "ocadLiquidado": 13036625.35,
+        "ocadPago": 11501667.5
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2197592.59,
+        "ocadEmpenhado": 2150875.3,
+        "ocadLiquidado": 1921902.91,
+        "ocadPago": 1835548.15
+      }
     }
   },
   {
@@ -41,6 +106,71 @@
       "ocadLiquidado": 2964566032.2,
       "ocadPago": 2852969712.9,
       "ocadDisponivel": 443960445.84
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 504624998.48,
+        "ocadEmpenhado": 443451893.06,
+        "ocadLiquidado": 443443656.36,
+        "ocadPago": 441990382.14
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2414614509.67,
+        "ocadEmpenhado": 2225097946.73,
+        "ocadLiquidado": 2114606704.01,
+        "ocadPago": 2032479779.45
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 9689107.24,
+        "ocadEmpenhado": 8995390.38,
+        "ocadLiquidado": 8907286.62,
+        "ocadPago": 8619800.44
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 17730760.63,
+        "ocadEmpenhado": 17724632.66,
+        "ocadLiquidado": 14290190.88,
+        "ocadPago": 12517544.45
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 426886642.91,
+        "ocadEmpenhado": 397901798.1,
+        "ocadLiquidado": 364171237.54,
+        "ocadPago": 339758408.04
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 7671164.51,
+        "ocadEmpenhado": 6619876.87,
+        "ocadLiquidado": 3606989.3,
+        "ocadPago": 3509789.3
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 3700689.38,
+        "ocadEmpenhado": 1957579.52,
+        "ocadLiquidado": 1612403.7,
+        "ocadPago": 1424312.76
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21411012.63,
+        "ocadEmpenhado": 15774563.31,
+        "ocadLiquidado": 12066162.26,
+        "ocadPago": 10954624.32
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2197592.59,
+        "ocadEmpenhado": 2197592.59,
+        "ocadLiquidado": 1861401.53,
+        "ocadPago": 1715072
+      }
     }
   },
   {
@@ -63,6 +193,71 @@
       "ocadLiquidado": 2672334646,
       "ocadPago": 2559074151.5,
       "ocadDisponivel": 730538729.51
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 503461888.78,
+        "ocadEmpenhado": 401905461.69,
+        "ocadLiquidado": 401905101.69,
+        "ocadPago": 401897952.27
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2438383715.13,
+        "ocadEmpenhado": 2042497558.17,
+        "ocadLiquidado": 1895205471.76,
+        "ocadPago": 1821776616.05
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 9350331.65,
+        "ocadEmpenhado": 8645266.18,
+        "ocadLiquidado": 8566538.54,
+        "ocadPago": 8287039.51
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 17422777.86,
+        "ocadLiquidado": 12726930.36,
+        "ocadPago": 10557221.13
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 398219526.2,
+        "ocadEmpenhado": 369270076.17,
+        "ocadLiquidado": 337246533.68,
+        "ocadPago": 302593008.34
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 7672379.44,
+        "ocadEmpenhado": 6621091.8,
+        "ocadLiquidado": 2650239.4,
+        "ocadPago": 2029049.65
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 4060689.38,
+        "ocadEmpenhado": 2317579.52,
+        "ocadLiquidado": 1441188.79,
+        "ocadPago": 1373872.52
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21299639.28,
+        "ocadEmpenhado": 15588923.37,
+        "ocadLiquidado": 10931415.35,
+        "ocadPago": 9020965.67
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2394445.02,
+        "ocadEmpenhado": 2352497.08,
+        "ocadLiquidado": 1661226.43,
+        "ocadPago": 1538426.36
+      }
     }
   },
   {
@@ -85,6 +280,71 @@
       "ocadLiquidado": 2422586082.61,
       "ocadPago": 2290897237.68,
       "ocadDisponivel": 979571862.77
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 503022352.58,
+        "ocadEmpenhado": 360700510.33,
+        "ocadLiquidado": 360700150.33,
+        "ocadPago": 360695252.56
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2442742372.06,
+        "ocadEmpenhado": 1884711001.92,
+        "ocadLiquidado": 1717134085.46,
+        "ocadPago": 1632173079.05
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 9376349.23,
+        "ocadEmpenhado": 8668913.86,
+        "ocadLiquidado": 8261478.76,
+        "ocadPago": 7834525.14
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 15200906.4,
+        "ocadLiquidado": 11059779.91,
+        "ocadPago": 8269611.03
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 394358591.5,
+        "ocadEmpenhado": 353909999.69,
+        "ocadLiquidado": 311872710.49,
+        "ocadPago": 270308434.16
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 7051163.08,
+        "ocadEmpenhado": 5474193.76,
+        "ocadLiquidado": 1158713.35,
+        "ocadPago": 1061513.35
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 4240689.38,
+        "ocadEmpenhado": 1966622.9,
+        "ocadLiquidado": 1412789.52,
+        "ocadPago": 1373872.52
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 20738151.72,
+        "ocadEmpenhado": 13177833.5,
+        "ocadLiquidado": 9531343.46,
+        "ocadPago": 7746418.23
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2597515.2,
+        "ocadEmpenhado": 1963632.54,
+        "ocadLiquidado": 1455031.33,
+        "ocadPago": 1434531.64
+      }
     }
   },
   {
@@ -107,6 +367,71 @@
       "ocadLiquidado": 2138691681.34,
       "ocadPago": 2014931644.37,
       "ocadDisponivel": 1240684169.35
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 502950401.21,
+        "ocadEmpenhado": 318640392.45,
+        "ocadLiquidado": 318640032.45,
+        "ocadPago": 318599634.57
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2433831930.17,
+        "ocadEmpenhado": 1738915932.03,
+        "ocadLiquidado": 1524080250.15,
+        "ocadPago": 1443206087.12
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 9063873.71,
+        "ocadEmpenhado": 8344598.3,
+        "ocadLiquidado": 7932693.66,
+        "ocadPago": 7525086.96
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 10644634.19,
+        "ocadLiquidado": 8816461.63,
+        "ocadPago": 7130313.1
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 381278218.87,
+        "ocadEmpenhado": 316587433.74,
+        "ocadLiquidado": 267184658.61,
+        "ocadPago": 229108587.44
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 6154642.31,
+        "ocadEmpenhado": 3982288.26,
+        "ocadLiquidado": 1306673.58,
+        "ocadPago": 631278.81
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 4744689.38,
+        "ocadEmpenhado": 1539049.17,
+        "ocadLiquidado": 744907.18,
+        "ocadPago": 705990.18
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 20723819.21,
+        "ocadEmpenhado": 11439361.58,
+        "ocadLiquidado": 8696544.68,
+        "ocadPago": 6782803.25
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2597515.2,
+        "ocadEmpenhado": 1754778.68,
+        "ocadLiquidado": 1289459.4,
+        "ocadPago": 1241862.94
+      }
     }
   },
   {
@@ -129,6 +454,71 @@
       "ocadLiquidado": 1833072641.3,
       "ocadPago": 1714867827.06,
       "ocadDisponivel": 1359612506.73
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 463737663.19,
+        "ocadEmpenhado": 277088775.35,
+        "ocadLiquidado": 277088415.35,
+        "ocadPago": 276978064.87
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2333710482.93,
+        "ocadEmpenhado": 1554956129.42,
+        "ocadLiquidado": 1307075325.81,
+        "ocadPago": 1229933150.66
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 8634153.4,
+        "ocadEmpenhado": 7526325.86,
+        "ocadLiquidado": 7082271.41,
+        "ocadPago": 5799600.72
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 9974734.02,
+        "ocadLiquidado": 7179119.14,
+        "ocadPago": 5580726.54
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 335903493.26,
+        "ocadEmpenhado": 268361571.25,
+        "ocadLiquidado": 225528736.42,
+        "ocadPago": 188919339.94
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 5098477.9,
+        "ocadEmpenhado": 2604201.3,
+        "ocadLiquidado": 611992.65,
+        "ocadPago": 579196.65
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 4744689.38,
+        "ocadEmpenhado": 1780382.67,
+        "ocadLiquidado": 705990.18,
+        "ocadPago": 608642.43
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 20803930.14,
+        "ocadEmpenhado": 10054549.7,
+        "ocadLiquidado": 6620262.53,
+        "ocadPago": 5296470.15
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2021497.2,
+        "ocadEmpenhado": 1733553.15,
+        "ocadLiquidado": 1180527.81,
+        "ocadPago": 1172635.1
+      }
     }
   },
   {
@@ -151,6 +541,71 @@
       "ocadLiquidado": 1459470307.09,
       "ocadPago": 1388537981.18,
       "ocadDisponivel": 1752252137.34
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 463250854.37,
+        "ocadEmpenhado": 227560789,
+        "ocadLiquidado": 227560429,
+        "ocadPago": 227554006.82
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2351727538.21,
+        "ocadEmpenhado": 1363991067.24,
+        "ocadLiquidado": 1030980331.52,
+        "ocadPago": 991127627.97
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 8207554.29,
+        "ocadEmpenhado": 5771753.82,
+        "ocadLiquidado": 5167218.69,
+        "ocadPago": 4936693.74
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 8066922.24,
+        "ocadLiquidado": 5724009.34,
+        "ocadPago": 4610693.8
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 338241158.1,
+        "ocadEmpenhado": 233162156.04,
+        "ocadLiquidado": 182936307.57,
+        "ocadPago": 154008903.2
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 3806458.82,
+        "ocadEmpenhado": 2579335.14,
+        "ocadLiquidado": 568504.65,
+        "ocadPago": 568504.65
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 5116732.63,
+        "ocadEmpenhado": 1539722.67,
+        "ocadLiquidado": 638694.07,
+        "ocadPago": 608642.43
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21038506.14,
+        "ocadEmpenhado": 7508489.4,
+        "ocadLiquidado": 4909471.33,
+        "ocadPago": 4146116.64
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2302881.24,
+        "ocadEmpenhado": 1501423.52,
+        "ocadLiquidado": 985340.92,
+        "ocadPago": 976791.93
+      }
     }
   },
   {
@@ -173,6 +628,71 @@
       "ocadLiquidado": 1159725558.68,
       "ocadPago": 1086115128.85,
       "ocadDisponivel": 2038472469.97
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 462765763.51,
+        "ocadEmpenhado": 185574502.31,
+        "ocadLiquidado": 185574142.31,
+        "ocadPago": 185562888.78
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2337822516.2,
+        "ocadEmpenhado": 1106787003.21,
+        "ocadLiquidado": 810729928.91,
+        "ocadPago": 772038195.35
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 8099554.29,
+        "ocadEmpenhado": 5082822.21,
+        "ocadLiquidado": 3946756.14,
+        "ocadPago": 3229176.46
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 7142930.82,
+        "ocadLiquidado": 4776556.76,
+        "ocadPago": 3596876.45
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 338843674.88,
+        "ocadEmpenhado": 195493103.89,
+        "ocadLiquidado": 149434377.37,
+        "ocadPago": 117559605.63
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 3806458.82,
+        "ocadEmpenhado": 1566165.59,
+        "ocadLiquidado": 52643.97,
+        "ocadPago": 52139.97
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 5116732.63,
+        "ocadEmpenhado": 1447725.59,
+        "ocadLiquidado": 516645.35,
+        "ocadPago": 516645.35
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21409686.45,
+        "ocadEmpenhado": 5675812.16,
+        "ocadLiquidado": 3932030.24,
+        "ocadPago": 2802160.76
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2302881.24,
+        "ocadEmpenhado": 1414378.55,
+        "ocadLiquidado": 762477.63,
+        "ocadPago": 757440.1
+      }
     }
   },
   {
@@ -195,6 +715,71 @@
       "ocadLiquidado": 886405883.28,
       "ocadPago": 797795351.56,
       "ocadDisponivel": 2339355094.34
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 462283603.1,
+        "ocadEmpenhado": 147250560.98,
+        "ocadLiquidado": 147250200.98,
+        "ocadPago": 147236266.68
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2364595767.86,
+        "ocadEmpenhado": 930593911.41,
+        "ocadLiquidado": 613507883.04,
+        "ocadPago": 557029870.1
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 8099554.29,
+        "ocadEmpenhado": 4422727.18,
+        "ocadLiquidado": 3540132.37,
+        "ocadPago": 2172010.35
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 6797171.99,
+        "ocadLiquidado": 3209649.66,
+        "ocadPago": 2317969.22
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 339599435.28,
+        "ocadEmpenhado": 166828652.91,
+        "ocadLiquidado": 115304962.54,
+        "ocadPago": 86754614.38
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 3806458.82,
+        "ocadEmpenhado": 1494671.31,
+        "ocadLiquidado": 41051.97,
+        "ocadPago": 41051.97
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 5125277.54,
+        "ocadEmpenhado": 1057673.95,
+        "ocadLiquidado": 516035.84,
+        "ocadPago": 329397.2
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21917238.86,
+        "ocadEmpenhado": 4147925.06,
+        "ocadLiquidado": 2481213.32,
+        "ocadPago": 1409960.48
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2302881.24,
+        "ocadEmpenhado": 1264903.36,
+        "ocadLiquidado": 554753.56,
+        "ocadPago": 504211.18
+      }
     }
   },
   {
@@ -217,6 +802,71 @@
       "ocadLiquidado": 621003431.11,
       "ocadPago": 552491339.01,
       "ocadDisponivel": 2600573699.38
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 461802245.5,
+        "ocadEmpenhado": 109947744.88,
+        "ocadLiquidado": 109947384.88,
+        "ocadPago": 109934187.67
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2358141459.53,
+        "ocadEmpenhado": 698366866.34,
+        "ocadLiquidado": 425674927.5,
+        "ocadPago": 374812558.32
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 8099554.29,
+        "ocadEmpenhado": 2898411.9,
+        "ocadLiquidado": 2324367.75,
+        "ocadPago": 1533911.57
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 5349386.84,
+        "ocadLiquidado": 2314779.86,
+        "ocadPago": 1487301.89
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 342047853.04,
+        "ocadEmpenhado": 137678421.9,
+        "ocadLiquidado": 78850021.32,
+        "ocadPago": 63171630.33
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 4048143.19,
+        "ocadEmpenhado": 1186943.31,
+        "ocadLiquidado": 29963.97,
+        "ocadPago": 29963.97
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 5125277.54,
+        "ocadEmpenhado": 943042.19,
+        "ocadLiquidado": 289346.01,
+        "ocadPago": 286118.86
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 21978955.53,
+        "ocadEmpenhado": 3093179.05,
+        "ocadLiquidado": 1245720.32,
+        "ocadPago": 916911.93
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2302881.24,
+        "ocadEmpenhado": 1006975.07,
+        "ocadLiquidado": 326919.5,
+        "ocadPago": 318754.47
+      }
     }
   },
   {
@@ -239,6 +889,71 @@
       "ocadLiquidado": 361701312.28,
       "ocadPago": 325192245.4,
       "ocadDisponivel": 2899180279.81
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 461322294.41,
+        "ocadEmpenhado": 73829083.08,
+        "ocadLiquidado": 73828723.08,
+        "ocadPago": 73824525.22
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2395088888.85,
+        "ocadEmpenhado": 482438734.71,
+        "ocadLiquidado": 242304420.86,
+        "ocadPago": 217862649.95
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 5399243.05,
+        "ocadEmpenhado": 1021342.29,
+        "ocadLiquidado": 362021.49,
+        "ocadPago": 325754.56
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 3334723.81,
+        "ocadLiquidado": 1618043.56,
+        "ocadPago": 726572.57
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 351953376.55,
+        "ocadEmpenhado": 64566592.43,
+        "ocadLiquidado": 42734347.02,
+        "ocadPago": 31957952.86
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 4048143.19,
+        "ocadEmpenhado": 1159482.52,
+        "ocadLiquidado": 11862,
+        "ocadPago": 11250
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 4597560,
+        "ocadEmpenhado": 286118.86,
+        "ocadLiquidado": 286118.86,
+        "ocadPago": 53281.06
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 18139644.17,
+        "ocadEmpenhado": 1323264.44,
+        "ocadLiquidado": 386835.73,
+        "ocadPago": 338987.24
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2301681.24,
+        "ocadEmpenhado": 542077.2,
+        "ocadLiquidado": 168939.68,
+        "ocadPago": 91271.94
+      }
     }
   },
   {
@@ -261,6 +976,71 @@
       "ocadLiquidado": 140047297.52,
       "ocadPago": 125480001.93,
       "ocadDisponivel": 3110232356.47
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 460360489.2,
+        "ocadAtualizado": 460840642.65,
+        "ocadEmpenhado": 38599581.93,
+        "ocadLiquidado": 38599221.93,
+        "ocadPago": 33050434.18
+      },
+      "717": {
+        "ocadInicial": 2385866052.79,
+        "ocadAtualizado": 2385546052.79,
+        "ocadEmpenhado": 143570285.78,
+        "ocadLiquidado": 88682332.69,
+        "ocadPago": 85420942.64
+      },
+      "718": {
+        "ocadInicial": 5235145.18,
+        "ocadAtualizado": 5235145.18,
+        "ocadEmpenhado": 542437.16,
+        "ocadLiquidado": 644.18,
+        "ocadPago": 0
+      },
+      "719": {
+        "ocadInicial": 18030760.63,
+        "ocadAtualizado": 18030760.63,
+        "ocadEmpenhado": 2583551.62,
+        "ocadLiquidado": 76732.23,
+        "ocadPago": 7000
+      },
+      "721": {
+        "ocadInicial": 352435028.31,
+        "ocadAtualizado": 352435028.31,
+        "ocadEmpenhado": 27411189,
+        "ocadLiquidado": 12646498.3,
+        "ocadPago": 6985883.68
+      },
+      "744": {
+        "ocadInicial": 4048143.19,
+        "ocadAtualizado": 4048143.19,
+        "ocadEmpenhado": 963988.27,
+        "ocadLiquidado": 11250,
+        "ocadPago": 0
+      },
+      "754": {
+        "ocadInicial": 4597560,
+        "ocadAtualizado": 4597560,
+        "ocadEmpenhado": 53281.06,
+        "ocadLiquidado": 0,
+        "ocadPago": 0
+      },
+      "760": {
+        "ocadInicial": 17244640,
+        "ocadAtualizado": 17244640,
+        "ocadEmpenhado": 646489.41,
+        "ocadLiquidado": 19489.04,
+        "ocadPago": 5724
+      },
+      "762": {
+        "ocadInicial": 2301681.24,
+        "ocadAtualizado": 2301681.24,
+        "ocadEmpenhado": 472768.29,
+        "ocadLiquidado": 11129.15,
+        "ocadPago": 10017.43
+      }
     }
   },
   {
@@ -283,6 +1063,71 @@
       "ocadLiquidado": 3147713233.31,
       "ocadPago": 3069761995.38,
       "ocadDisponivel": 207651227.58
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 427609202.21,
+        "ocadEmpenhado": 427548272.62,
+        "ocadLiquidado": 427548272.62,
+        "ocadPago": 422600925.32
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2394288729.52,
+        "ocadEmpenhado": 2326802212.15,
+        "ocadLiquidado": 2250259965.7,
+        "ocadPago": 2209273043.14
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 8378804.95,
+        "ocadEmpenhado": 8323871.77,
+        "ocadLiquidado": 8293237.35,
+        "ocadPago": 7746937.19
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 14527078.08,
+        "ocadEmpenhado": 14518910.65,
+        "ocadLiquidado": 13787946.09,
+        "ocadPago": 12160532.54
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 461689237.46,
+        "ocadEmpenhado": 444956998.55,
+        "ocadLiquidado": 417234695.26,
+        "ocadPago": 387855228.68
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 14268252.36,
+        "ocadEmpenhado": 13443371.93,
+        "ocadLiquidado": 6378821.03,
+        "ocadPago": 6355927.55
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 2853656.53,
+        "ocadEmpenhado": 1806255.34,
+        "ocadLiquidado": 1515992.48,
+        "ocadPago": 1444042.89
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 28066176.12,
+        "ocadEmpenhado": 21455754.64,
+        "ocadLiquidado": 19873524.83,
+        "ocadPago": 19504580.12
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 3683323.66,
+        "ocadEmpenhado": 2940297.15,
+        "ocadLiquidado": 2820777.95,
+        "ocadPago": 2820777.95
+      }
     }
   },
   {
@@ -305,6 +1150,71 @@
       "ocadLiquidado": 2723095066.13,
       "ocadPago": 2627023090.3,
       "ocadDisponivel": 463945066.9
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 387855087.17,
+        "ocadEmpenhado": 374880653.76,
+        "ocadLiquidado": 374880653.76,
+        "ocadPago": 368459583
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2307907347.68,
+        "ocadEmpenhado": 2091370331.08,
+        "ocadLiquidado": 1938349389.32,
+        "ocadPago": 1885785283.45
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 8232704.58,
+        "ocadEmpenhado": 8162333.79,
+        "ocadLiquidado": 7387139.57,
+        "ocadPago": 6257998.09
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 14777718.02,
+        "ocadEmpenhado": 13731323.99,
+        "ocadLiquidado": 11462320.05,
+        "ocadPago": 10385750.52
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 416771022.94,
+        "ocadEmpenhado": 393049286.7,
+        "ocadLiquidado": 368751051.12,
+        "ocadPago": 335441598.38
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 15914746.35,
+        "ocadEmpenhado": 14548525.57,
+        "ocadLiquidado": 5636774.13,
+        "ocadPago": 5294666.13
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 3680335.26,
+        "ocadEmpenhado": 2945828.07,
+        "ocadLiquidado": 380825.62,
+        "ocadPago": 190256.72
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 28127409.01,
+        "ocadEmpenhado": 19966541.63,
+        "ocadLiquidado": 13895062.66,
+        "ocadPago": 12864187.57
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 3773762.02,
+        "ocadEmpenhado": 3242192.74,
+        "ocadLiquidado": 2351849.9,
+        "ocadPago": 2343766.44
+      }
     }
   },
   {
@@ -327,6 +1237,71 @@
       "ocadLiquidado": 2485639604.91,
       "ocadPago": 2355172684.2,
       "ocadDisponivel": 671862680.38
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383226304.08,
+        "ocadEmpenhado": 338615235.01,
+        "ocadLiquidado": 338615235.01,
+        "ocadPago": 332366868.61
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2287873892.02,
+        "ocadEmpenhado": 1949758553.02,
+        "ocadLiquidado": 1774051018.56,
+        "ocadPago": 1704026409.92
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 7094766.76,
+        "ocadLiquidado": 6263433.33,
+        "ocadPago": 5461285.59
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 14777718.02,
+        "ocadEmpenhado": 13622042.75,
+        "ocadLiquidado": 10408828.64,
+        "ocadPago": 8627744.21
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 412520105.66,
+        "ocadEmpenhado": 365737407.69,
+        "ocadLiquidado": 336627241.75,
+        "ocadPago": 287317788.94
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 15207846.76,
+        "ocadEmpenhado": 13184213.23,
+        "ocadLiquidado": 5124980.42,
+        "ocadPago": 4782725.07
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4270015.26,
+        "ocadEmpenhado": 2207828.07,
+        "ocadLiquidado": 190256.72,
+        "ocadPago": 190256.72
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 28869263.53,
+        "ocadEmpenhado": 18073504.21,
+        "ocadLiquidado": 12303803.17,
+        "ocadPago": 10495637.2
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 3531043.58,
+        "ocadEmpenhado": 2878688.97,
+        "ocadLiquidado": 2054807.31,
+        "ocadPago": 1903967.94
+      }
     }
   },
   {
@@ -349,6 +1324,71 @@
       "ocadLiquidado": 2174210885.99,
       "ocadPago": 2056942114.68,
       "ocadDisponivel": 937865840.04
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383224504.08,
+        "ocadEmpenhado": 301357241.99,
+        "ocadLiquidado": 301357241.99,
+        "ocadPago": 296887116.67
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2283500806.97,
+        "ocadEmpenhado": 1787504842.07,
+        "ocadLiquidado": 1550958120.27,
+        "ocadPago": 1482448905.25
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 6303592.85,
+        "ocadLiquidado": 5152762.54,
+        "ocadPago": 4562021.64
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15856282.81,
+        "ocadEmpenhado": 12221106.72,
+        "ocadLiquidado": 9043074.58,
+        "ocadPago": 7125879.89
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 370779971.89,
+        "ocadEmpenhado": 338842213.07,
+        "ocadLiquidado": 291604263.97,
+        "ocadPago": 251349312.6
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 15207846.76,
+        "ocadEmpenhado": 12441665.75,
+        "ocadLiquidado": 4117015.68,
+        "ocadPago": 3862126.62
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4270015.26,
+        "ocadEmpenhado": 2207828.07,
+        "ocadLiquidado": 190256.72,
+        "ocadPago": 190256.72
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 28636500.08,
+        "ocadEmpenhado": 15082737,
+        "ocadLiquidado": 10063018.73,
+        "ocadPago": 8921953.36
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 3374701.8,
+        "ocadEmpenhado": 2535230.42,
+        "ocadLiquidado": 1725131.51,
+        "ocadPago": 1594541.93
+      }
     }
   },
   {
@@ -371,6 +1411,71 @@
       "ocadLiquidado": 1883547652.26,
       "ocadPago": 1813917945.98,
       "ocadDisponivel": 1194699993.11
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383224504.08,
+        "ocadEmpenhado": 265483225.36,
+        "ocadLiquidado": 265483225.36,
+        "ocadPago": 265477066.56
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2264904818.47,
+        "ocadEmpenhado": 1604126122.63,
+        "ocadLiquidado": 1343236245.45,
+        "ocadPago": 1306933910.11
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 5535833.09,
+        "ocadLiquidado": 4050947.83,
+        "ocadPago": 3890611.51
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15856282.81,
+        "ocadEmpenhado": 10365832.22,
+        "ocadLiquidado": 7375322.67,
+        "ocadPago": 6260134.57
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 358767903.9,
+        "ocadEmpenhado": 296571790.58,
+        "ocadLiquidado": 250070541.66,
+        "ocadPago": 218555439.46
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 13915090.31,
+        "ocadEmpenhado": 11360503.31,
+        "ocadLiquidado": 3161581.82,
+        "ocadPago": 3161555.9
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4270015.26,
+        "ocadEmpenhado": 1774778.2,
+        "ocadLiquidado": 190256.72,
+        "ocadPago": 62935.51
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 26779133.62,
+        "ocadEmpenhado": 10602777.69,
+        "ocadLiquidado": 8541277.75,
+        "ocadPago": 8297474.27
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 3303800.54,
+        "ocadEmpenhado": 2565709.67,
+        "ocadLiquidado": 1438253,
+        "ocadPago": 1278818.09
+      }
     }
   },
   {
@@ -393,6 +1498,71 @@
       "ocadLiquidado": 1614505039.16,
       "ocadPago": 1542809301.92,
       "ocadDisponivel": 1289432458.34
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383224504.08,
+        "ocadEmpenhado": 229009023.08,
+        "ocadLiquidado": 229009023.08,
+        "ocadPago": 225897729.57
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2135851917.59,
+        "ocadEmpenhado": 1410988293.35,
+        "ocadLiquidado": 1153722384.67,
+        "ocadPago": 1117091125.68
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 4482606.2,
+        "ocadLiquidado": 3602758,
+        "ocadPago": 3329531.41
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15820549.7,
+        "ocadEmpenhado": 9416961.5,
+        "ocadLiquidado": 6232997.85,
+        "ocadPago": 5461489.47
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 315261124.45,
+        "ocadEmpenhado": 257688854.17,
+        "ocadLiquidado": 210397613.91,
+        "ocadPago": 180624052.55
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 13352435.88,
+        "ocadEmpenhado": 11212243.97,
+        "ocadLiquidado": 2639663.87,
+        "ocadPago": 1851938.51
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4270015.26,
+        "ocadEmpenhado": 1234778.2,
+        "ocadLiquidado": 62935.51,
+        "ocadPago": 62935.51
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 25627053.62,
+        "ocadEmpenhado": 9413604.48,
+        "ocadLiquidado": 7589508.64,
+        "ocadPago": 7405870.75
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 3303800.54,
+        "ocadEmpenhado": 2405196.85,
+        "ocadLiquidado": 1248153.63,
+        "ocadPago": 1084628.47
+      }
     }
   },
   {
@@ -415,6 +1585,71 @@
       "ocadLiquidado": 1296917642.93,
       "ocadPago": 1239737290.71,
       "ocadDisponivel": 1598305559.04
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383224504.08,
+        "ocadEmpenhado": 186757549.17,
+        "ocadLiquidado": 186757549.17,
+        "ocadPago": 186745238.75
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2131402768.14,
+        "ocadEmpenhado": 1188304025,
+        "ocadLiquidado": 921848890.22,
+        "ocadPago": 891660952.99
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 3807739.53,
+        "ocadLiquidado": 3088757.64,
+        "ocadPago": 3030358.44
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15820549.7,
+        "ocadEmpenhado": 7322553.26,
+        "ocadLiquidado": 5092704.93,
+        "ocadPago": 4188637.54
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 310481194.72,
+        "ocadEmpenhado": 212142956.32,
+        "ocadLiquidado": 172314679.89,
+        "ocadPago": 146790931.9
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 14364818.52,
+        "ocadEmpenhado": 10234275.3,
+        "ocadLiquidado": 1167438.94,
+        "ocadPago": 1165538.82
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4255200,
+        "ocadEmpenhado": 1162068.85,
+        "ocadLiquidado": 62935.51,
+        "ocadPago": 62935.51
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 25548997,
+        "ocadEmpenhado": 8174705.86,
+        "ocadLiquidado": 5506527.23,
+        "ocadPago": 5103751.45
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 2899073.43,
+        "ocadEmpenhado": 1543942.95,
+        "ocadLiquidado": 1078159.4,
+        "ocadPago": 988945.31
+      }
     }
   },
   {
@@ -437,6 +1672,71 @@
       "ocadLiquidado": 1054576252.76,
       "ocadPago": 994048157.76,
       "ocadDisponivel": 1828058218.65
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383224504.08,
+        "ocadEmpenhado": 154554756.49,
+        "ocadLiquidado": 154554756.49,
+        "ocadPago": 153268671.35
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2121261043.66,
+        "ocadEmpenhado": 1021966940.23,
+        "ocadLiquidado": 750643766.31,
+        "ocadPago": 716503289.32
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 3263547.4,
+        "ocadLiquidado": 2454656.93,
+        "ocadPago": 2454656.93
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15820549.7,
+        "ocadEmpenhado": 6617932.76,
+        "ocadLiquidado": 3995084.83,
+        "ocadPago": 3387224.23
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 308341566.53,
+        "ocadEmpenhado": 176565559.62,
+        "ocadLiquidado": 137650122.57,
+        "ocadPago": 114619885.61
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 16034313.22,
+        "ocadEmpenhado": 9604481.9,
+        "ocadLiquidado": 391280.03,
+        "ocadPago": 391064.03
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4255200,
+        "ocadEmpenhado": 438792.15,
+        "ocadLiquidado": 46836.52,
+        "ocadPago": 46836.52
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 23572229.17,
+        "ocadEmpenhado": 5649832.34,
+        "ocadLiquidado": 3921981.92,
+        "ocadPago": 2618968.71
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 2898968.67,
+        "ocadEmpenhado": 1477619.83,
+        "ocadLiquidado": 917767.16,
+        "ocadPago": 757561.06
+      }
     }
   },
   {
@@ -459,6 +1759,71 @@
       "ocadLiquidado": 809665213.63,
       "ocadPago": 751490575.95,
       "ocadDisponivel": 2069779714.4
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383187590.5,
+        "ocadEmpenhado": 122564434.34,
+        "ocadLiquidado": 122564434.34,
+        "ocadPago": 122564434.34
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2117311827.32,
+        "ocadEmpenhado": 861333709.39,
+        "ocadLiquidado": 576586226.19,
+        "ocadPago": 541392631.91
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226096.38,
+        "ocadEmpenhado": 3127409.51,
+        "ocadLiquidado": 1220847.64,
+        "ocadPago": 1065396.95
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15820549.7,
+        "ocadEmpenhado": 5520456.13,
+        "ocadLiquidado": 2579141.46,
+        "ocadPago": 2181531.4
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 309184776.72,
+        "ocadEmpenhado": 139281017.61,
+        "ocadLiquidado": 103308849.29,
+        "ocadPago": 81479436.52
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 16124147.08,
+        "ocadEmpenhado": 9547660.39,
+        "ocadLiquidado": 377546.03,
+        "ocadPago": 368240.03
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4255200,
+        "ocadEmpenhado": 422693.16,
+        "ocadLiquidado": 46836.52,
+        "ocadPago": 46836.52
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 23464094.75,
+        "ocadEmpenhado": 4886764.42,
+        "ocadLiquidado": 2404706.6,
+        "ocadPago": 1916529.46
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 2870645.58,
+        "ocadEmpenhado": 1342934.5,
+        "ocadLiquidado": 576625.56,
+        "ocadPago": 475538.82
+      }
     }
   },
   {
@@ -481,6 +1846,71 @@
       "ocadLiquidado": 574010135.12,
       "ocadPago": 520413303.38,
       "ocadDisponivel": 2306759089.15
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383182685.64,
+        "ocadEmpenhado": 91028881.51,
+        "ocadLiquidado": 91028881.51,
+        "ocadPago": 90992098.92
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2117242342.72,
+        "ocadEmpenhado": 701001256.69,
+        "ocadLiquidado": 404762097.63,
+        "ocadPago": 368928062.74
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226276.38,
+        "ocadEmpenhado": 2297045.72,
+        "ocadLiquidado": 858456.14,
+        "ocadPago": 767329.51
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15820549.7,
+        "ocadEmpenhado": 5581664.02,
+        "ocadLiquidado": 2105730.16,
+        "ocadPago": 1553782.33
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 308873667.61,
+        "ocadEmpenhado": 104386847,
+        "ocadLiquidado": 73709349.55,
+        "ocadPago": 57024075.03
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 18166875.83,
+        "ocadEmpenhado": 9312828.79,
+        "ocadLiquidado": 22536,
+        "ocadPago": 22374
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4255200,
+        "ocadEmpenhado": 46836.52,
+        "ocadLiquidado": 46836.52,
+        "ocadPago": 46836.52
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 23271380.81,
+        "ocadEmpenhado": 2580403.19,
+        "ocadLiquidado": 1090180.06,
+        "ocadPago": 805344.46
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 2730245.58,
+        "ocadEmpenhado": 958093.8,
+        "ocadLiquidado": 386067.55,
+        "ocadPago": 273399.87
+      }
     }
   },
   {
@@ -503,6 +1933,71 @@
       "ocadLiquidado": 350100619.95,
       "ocadPago": 315188611.78,
       "ocadDisponivel": 2499062103.14
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383176533.38,
+        "ocadEmpenhado": 60666196,
+        "ocadLiquidado": 60666196,
+        "ocadPago": 60665476
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2096316336.31,
+        "ocadEmpenhado": 537665233.63,
+        "ocadLiquidado": 244774971.33,
+        "ocadPago": 222461637.22
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226276.38,
+        "ocadEmpenhado": 2107336.45,
+        "ocadLiquidado": 559105.89,
+        "ocadPago": 559105.89
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15628760.63,
+        "ocadEmpenhado": 3055233.72,
+        "ocadLiquidado": 1327788.87,
+        "ocadPago": 572416.73
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 306251032.34,
+        "ocadEmpenhado": 66864975.34,
+        "ocadLiquidado": 42274710.74,
+        "ocadPago": 30538314.73
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 20093357.25,
+        "ocadEmpenhado": 820175.5,
+        "ocadLiquidado": 11160,
+        "ocadPago": 10998
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4255200,
+        "ocadEmpenhado": 46836.52,
+        "ocadLiquidado": 0,
+        "ocadPago": 0
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 13807181.22,
+        "ocadEmpenhado": 671390,
+        "ocadLiquidado": 266187.49,
+        "ocadPago": 256171.31
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 2408045.58,
+        "ocadEmpenhado": 643024.33,
+        "ocadLiquidado": 220499.63,
+        "ocadPago": 124491.9
+      }
     }
   },
   {
@@ -525,6 +2020,71 @@
       "ocadLiquidado": 150660468.21,
       "ocadPago": 133148324.7,
       "ocadDisponivel": 2677849972.37
+    },
+    "porOrgao": {
+      "714": {
+        "ocadInicial": 383265839.85,
+        "ocadAtualizado": 383170381.11,
+        "ocadEmpenhado": 30575701.05,
+        "ocadLiquidado": 30575701.05,
+        "ocadPago": 30575701.05
+      },
+      "717": {
+        "ocadInicial": 2082384231.39,
+        "ocadAtualizado": 2082312591.39,
+        "ocadEmpenhado": 131250575.75,
+        "ocadLiquidado": 103012735.36,
+        "ocadPago": 90761498.92
+      },
+      "718": {
+        "ocadInicial": 5055505.18,
+        "ocadAtualizado": 7226276.38,
+        "ocadEmpenhado": 2013828.82,
+        "ocadLiquidado": 540000,
+        "ocadPago": 540000
+      },
+      "719": {
+        "ocadInicial": 15628760.63,
+        "ocadAtualizado": 15628760.63,
+        "ocadEmpenhado": 3022800.2,
+        "ocadLiquidado": 287740.16,
+        "ocadPago": 4833.79
+      },
+      "721": {
+        "ocadInicial": 302880723.75,
+        "ocadAtualizado": 298170015.34,
+        "ocadEmpenhado": 23319739.67,
+        "ocadLiquidado": 16224062.61,
+        "ocadPago": 11248717.86
+      },
+      "744": {
+        "ocadInicial": 24200126.09,
+        "ocadAtualizado": 21409393.27,
+        "ocadEmpenhado": 38736,
+        "ocadLiquidado": 0,
+        "ocadPago": 0
+      },
+      "754": {
+        "ocadInicial": 4467600,
+        "ocadAtualizado": 4467600,
+        "ocadEmpenhado": 0,
+        "ocadLiquidado": 0,
+        "ocadPago": 0
+      },
+      "760": {
+        "ocadInicial": 13807181.22,
+        "ocadAtualizado": 13807181.22,
+        "ocadEmpenhado": 486,
+        "ocadLiquidado": 486,
+        "ocadPago": 486
+      },
+      "762": {
+        "ocadInicial": 2318241.24,
+        "ocadAtualizado": 2318241.24,
+        "ocadEmpenhado": 28041.03,
+        "ocadLiquidado": 19743.03,
+        "ocadPago": 17087.08
+      }
     }
   }
 ]

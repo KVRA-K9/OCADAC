@@ -19,6 +19,7 @@ export function LandingHeader() {
     { href: "/#eixos", label: t.landing.header.eixos },
     { href: "/#base-legal", label: t.landing.header.baseLegal },
     { href: "/#relatorios", label: t.landing.header.relatorios },
+    { href: "/#noticias", label: t.landing.header.noticias },
   ] as const;
 
   return (

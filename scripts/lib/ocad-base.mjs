@@ -606,6 +606,28 @@ export async function lerCorteMensal(raiz, chave) {
  * manifesto `data/base-ocad-meses.json`, evitando reescrita quando não há
  * mudança substantiva nos dados.
  */
+function resumirPorOrgao(registros) {
+  const mapa = new Map();
+  for (const r of registros) {
+    const atual = mapa.get(r.secretariaCodigo) ?? {
+      ocadInicial: 0,
+      ocadAtualizado: 0,
+      ocadEmpenhado: 0,
+      ocadLiquidado: 0,
+      ocadPago: 0,
+    };
+    atual.ocadInicial = centavos(atual.ocadInicial + r.ocadInicial);
+    atual.ocadAtualizado = centavos(atual.ocadAtualizado + r.ocadAtualizado);
+    atual.ocadEmpenhado = centavos(atual.ocadEmpenhado + r.ocadEmpenhado);
+    atual.ocadLiquidado = centavos(atual.ocadLiquidado + r.ocadLiquidado);
+    atual.ocadPago = centavos(atual.ocadPago + r.ocadPago);
+    mapa.set(r.secretariaCodigo, atual);
+  }
+  return Object.fromEntries(
+    [...mapa.entries()].sort(([a], [b]) => a.localeCompare(b)),
+  );
+}
+
 export async function gravarCorteMensal(raiz, ano, mes, { registros, meta }) {
   const chave = chaveCorteMensal(ano, mes);
   const pastaMeses = resolve(raiz, "public", "data", "meses");
@@ -645,6 +667,7 @@ export async function gravarCorteMensal(raiz, ano, mes, { registros, meta }) {
     linhasFonte: metaCorte.linhasFonte,
     fontesDistintas: metaCorte.fontesDistintas,
     totais: metaCorte.totais,
+    porOrgao: resumirPorOrgao(registros),
   };
 
   const manifestoNovo = [

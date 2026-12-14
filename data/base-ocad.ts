@@ -71,6 +71,14 @@ export interface MetaBase {
   totais: ValoresOrcamentarios & { ocadEmpenhado: number; ocadPago: number };
 }
 
+export interface ResumoOrgaoMensal {
+  ocadInicial: number;
+  ocadAtualizado: number;
+  ocadEmpenhado: number;
+  ocadLiquidado: number;
+  ocadPago: number;
+}
+
 export interface CorteMensalMeta {
   chave: string;
   ano: number;
@@ -84,6 +92,7 @@ export interface CorteMensalMeta {
   linhasFonte: number;
   fontesDistintas: number;
   totais: ValoresOrcamentarios & { ocadEmpenhado: number; ocadPago: number };
+  porOrgao?: Record<string, ResumoOrgaoMensal>;
   ehAtual?: boolean;
 }
 
@@ -184,6 +193,27 @@ const manifestoCortes = (manifestoMesesBruto as CorteMensalMeta[]).filter(
   (c) => !(c.ano === anoBaseAtual && c.mes === mesBaseAtual),
 );
 
+const resumoOrgaosAtual = (() => {
+  const mapa = new Map<string, ResumoOrgaoMensal>();
+  for (const item of orcamentoData) {
+    const cod = item.orgaoCodigo;
+    const acc = mapa.get(cod) ?? {
+      ocadInicial: 0,
+      ocadAtualizado: 0,
+      ocadEmpenhado: 0,
+      ocadLiquidado: 0,
+      ocadPago: 0,
+    };
+    acc.ocadInicial += item.valores.ocadInicial;
+    acc.ocadAtualizado += item.valores.ocadAtualizado;
+    acc.ocadEmpenhado += item.valores.ocadEmpenhado;
+    acc.ocadLiquidado += item.valores.ocadLiquidado;
+    acc.ocadPago += item.valores.ocadPago;
+    mapa.set(cod, acc);
+  }
+  return Object.fromEntries(mapa.entries());
+})();
+
 export const mesesDisponiveis: CorteMensalMeta[] = [
   {
     chave: OPCAO_MES_ATUAL,
@@ -198,6 +228,7 @@ export const mesesDisponiveis: CorteMensalMeta[] = [
     linhasFonte: metaBase.linhasFonte,
     fontesDistintas: metaBase.fontesDistintas,
     totais: metaBase.totais,
+    porOrgao: resumoOrgaosAtual,
     ehAtual: true,
   },
   ...manifestoCortes,
