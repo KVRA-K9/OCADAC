@@ -17,19 +17,19 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 26708031.91,
         "ocadInicial": 9614891.49,
-        "ocadAtualizado": 11795894.87,
-        "ocadEmpenhado": 11795894.87,
-        "ocadLiquidado": 11795894.87,
-        "ocadPago": 11795537.37,
+        "ocadAtualizado": 11813438.94,
+        "ocadEmpenhado": 11813438.94,
+        "ocadLiquidado": 11813438.94,
+        "ocadPago": 11812704.98,
         "ocadDisponivel": 0
       }
     ],
     "dotacaoInicial": 26708031.91,
     "ocadInicial": 9614891.49,
-    "ocadAtualizado": 11795894.87,
-    "ocadEmpenhado": 11795894.87,
-    "ocadLiquidado": 11795894.87,
-    "ocadPago": 11795537.37,
+    "ocadAtualizado": 11813438.94,
+    "ocadEmpenhado": 11813438.94,
+    "ocadLiquidado": 11813438.94,
+    "ocadPago": 11812704.98,
     "ocadDisponivel": 0
   },
   {
@@ -138,21 +138,21 @@
         "nome": "RECURSOS DEST. AO DES. DAS AÇÕES DE SAÚDE (12%)",
         "dotacaoInicial": 928611618.48,
         "ocadInicial": 334300182.65,
-        "ocadAtualizado": 395812404.97,
-        "ocadEmpenhado": 395812404.97,
-        "ocadLiquidado": 395812044.97,
-        "ocadPago": 395805253.37,
-        "ocadDisponivel": 360
+        "ocadAtualizado": 396026669.15,
+        "ocadEmpenhado": 396025498.46,
+        "ocadLiquidado": 396025138.46,
+        "ocadPago": 395923734.25,
+        "ocadDisponivel": 1530.69
       },
       {
         "codigo": "15000100",
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 179440539.96,
         "ocadInicial": 64598594.39,
-        "ocadAtualizado": 44119574.5,
-        "ocadEmpenhado": 44119574.5,
-        "ocadLiquidado": 44119574.5,
-        "ocadPago": 44119574.5,
+        "ocadAtualizado": 44133398.5,
+        "ocadEmpenhado": 44133398.5,
+        "ocadLiquidado": 44133398.5,
+        "ocadPago": 44133398.5,
         "ocadDisponivel": 0
       },
       {
@@ -169,11 +169,11 @@
     ],
     "dotacaoInicial": 1108052158.44,
     "ocadInicial": 398898777.04,
-    "ocadAtualizado": 445858966.69,
-    "ocadEmpenhado": 445857883.28,
-    "ocadLiquidado": 445857523.28,
-    "ocadPago": 445850731.68,
-    "ocadDisponivel": 1443.41
+    "ocadAtualizado": 446087054.87,
+    "ocadEmpenhado": 446084800.77,
+    "ocadLiquidado": 446084440.77,
+    "ocadPago": 445983036.56,
+    "ocadDisponivel": 2614.1
   },
   {
     "ano": 2026,
@@ -360,18 +360,18 @@
         "ocadInicial": 3750000,
         "ocadAtualizado": 2312730.82,
         "ocadEmpenhado": 2312730.82,
-        "ocadLiquidado": 2312425.12,
-        "ocadPago": 2000895.69,
-        "ocadDisponivel": 305.7
+        "ocadLiquidado": 2312730.82,
+        "ocadPago": 2029574.29,
+        "ocadDisponivel": 0
       }
     ],
     "dotacaoInicial": 8650000,
     "ocadInicial": 8650000,
     "ocadAtualizado": 5212730.82,
     "ocadEmpenhado": 2312730.82,
-    "ocadLiquidado": 2312425.12,
-    "ocadPago": 2000895.69,
-    "ocadDisponivel": 2900305.7
+    "ocadLiquidado": 2312730.82,
+    "ocadPago": 2029574.29,
+    "ocadDisponivel": 2900000
   },
   {
     "ano": 2026,
@@ -403,7 +403,7 @@
         "dotacaoInicial": 1300000,
         "ocadInicial": 1300000,
         "ocadAtualizado": 5176192.64,
-        "ocadEmpenhado": 5176192.64,
+        "ocadEmpenhado": 0,
         "ocadLiquidado": 0,
         "ocadPago": 0,
         "ocadDisponivel": 5176192.64
@@ -412,7 +412,7 @@
     "dotacaoInicial": 6000000,
     "ocadInicial": 6000000,
     "ocadAtualizado": 8360817.41,
-    "ocadEmpenhado": 5176192.64,
+    "ocadEmpenhado": 0,
     "ocadLiquidado": 0,
     "ocadPago": 0,
     "ocadDisponivel": 8360817.41
@@ -436,10 +436,10 @@
         "dotacaoInicial": 90000000,
         "ocadInicial": 90000000,
         "ocadAtualizado": 80698400.74,
-        "ocadEmpenhado": 77395597.92,
-        "ocadLiquidado": 69920703.63,
-        "ocadPago": 46325067.49,
-        "ocadDisponivel": 10777697.11
+        "ocadEmpenhado": 69995318.38,
+        "ocadLiquidado": 69995318.38,
+        "ocadPago": 49295849.56,
+        "ocadDisponivel": 10703082.36
       },
       {
         "codigo": "15001001",
@@ -489,10 +489,10 @@
     "dotacaoInicial": 105500000,
     "ocadInicial": 105500000,
     "ocadAtualizado": 82742367.26,
-    "ocadEmpenhado": 78563532.99,
-    "ocadLiquidado": 71088638.7,
-    "ocadPago": 46523443.09,
-    "ocadDisponivel": 11653728.56
+    "ocadEmpenhado": 71163253.45,
+    "ocadLiquidado": 71163253.45,
+    "ocadPago": 49494225.16,
+    "ocadDisponivel": 11579113.81
   },
   {
     "ano": 2026,
@@ -514,9 +514,9 @@
         "ocadInicial": 73000000,
         "ocadAtualizado": 73817124.55,
         "ocadEmpenhado": 73355458.24,
-        "ocadLiquidado": 65410018.42,
-        "ocadPago": 50421773.11,
-        "ocadDisponivel": 8407106.13
+        "ocadLiquidado": 65558797.42,
+        "ocadPago": 51215363.94,
+        "ocadDisponivel": 8258327.13
       },
       {
         "codigo": "15530200",
@@ -534,9 +534,9 @@
     "ocadInicial": 80000000,
     "ocadAtualizado": 80817124.55,
     "ocadEmpenhado": 79863472.4,
-    "ocadLiquidado": 71331854.92,
-    "ocadPago": 56343609.61,
-    "ocadDisponivel": 9485269.63
+    "ocadLiquidado": 71480633.92,
+    "ocadPago": 57137200.44,
+    "ocadDisponivel": 9336490.63
   },
   {
     "ano": 2026,
@@ -558,18 +558,18 @@
         "ocadInicial": 71311146.49,
         "ocadAtualizado": 70122071.55,
         "ocadEmpenhado": 70081101.18,
-        "ocadLiquidado": 58565756.44,
-        "ocadPago": 58336256.44,
-        "ocadDisponivel": 11556315.11
+        "ocadLiquidado": 62869133.62,
+        "ocadPago": 62775704.62,
+        "ocadDisponivel": 7252937.93
       }
     ],
     "dotacaoInicial": 71311146.49,
     "ocadInicial": 71311146.49,
     "ocadAtualizado": 70122071.55,
     "ocadEmpenhado": 70081101.18,
-    "ocadLiquidado": 58565756.44,
-    "ocadPago": 58336256.44,
-    "ocadDisponivel": 11556315.11
+    "ocadLiquidado": 62869133.62,
+    "ocadPago": 62775704.62,
+    "ocadDisponivel": 7252937.93
   },
   {
     "ano": 2026,
@@ -592,7 +592,7 @@
         "ocadAtualizado": 45089222.7,
         "ocadEmpenhado": 41971778.89,
         "ocadLiquidado": 29343523.75,
-        "ocadPago": 28963834.47,
+        "ocadPago": 29134896.65,
         "ocadDisponivel": 15745698.95
       }
     ],
@@ -601,7 +601,7 @@
     "ocadAtualizado": 45089222.7,
     "ocadEmpenhado": 41971778.89,
     "ocadLiquidado": 29343523.75,
-    "ocadPago": 28963834.47,
+    "ocadPago": 29134896.65,
     "ocadDisponivel": 15745698.95
   },
   {
@@ -623,10 +623,10 @@
         "dotacaoInicial": 96050000,
         "ocadInicial": 34578000,
         "ocadAtualizado": 28634138.85,
-        "ocadEmpenhado": 27839231.96,
-        "ocadLiquidado": 26950137.77,
-        "ocadPago": 23720476.35,
-        "ocadDisponivel": 1684001.08
+        "ocadEmpenhado": 28103268.81,
+        "ocadLiquidado": 26964786.16,
+        "ocadPago": 24088234.9,
+        "ocadDisponivel": 1669352.69
       },
       {
         "codigo": "15700200",
@@ -646,18 +646,18 @@
         "ocadInicial": 122400,
         "ocadAtualizado": 2182987.1,
         "ocadEmpenhado": 2178928.4,
-        "ocadLiquidado": 1825912.69,
+        "ocadLiquidado": 1860340.72,
         "ocadPago": 1825912.69,
-        "ocadDisponivel": 357074.41
+        "ocadDisponivel": 322646.38
       }
     ],
     "dotacaoInicial": 101280000,
     "ocadInicial": 36460800,
     "ocadAtualizado": 31497525.95,
-    "ocadEmpenhado": 30018160.36,
-    "ocadLiquidado": 28776050.46,
-    "ocadPago": 25546389.04,
-    "ocadDisponivel": 2721475.49
+    "ocadEmpenhado": 30282197.22,
+    "ocadLiquidado": 28825126.88,
+    "ocadPago": 25914147.59,
+    "ocadDisponivel": 2672399.07
   },
   {
     "ano": 2026,
@@ -777,9 +777,9 @@
         "dotacaoInicial": 19000000,
         "ocadInicial": 19000000,
         "ocadAtualizado": 32391302.65,
-        "ocadEmpenhado": 32061177.65,
+        "ocadEmpenhado": 32391302.65,
         "ocadLiquidado": 30142275.41,
-        "ocadPago": 19133729.96,
+        "ocadPago": 19171237.84,
         "ocadDisponivel": 2249027.24
       },
       {
@@ -841,9 +841,9 @@
     "dotacaoInicial": 42770000,
     "ocadInicial": 42770000,
     "ocadAtualizado": 55770843.46,
-    "ocadEmpenhado": 35145023.95,
+    "ocadEmpenhado": 35475148.95,
     "ocadLiquidado": 32891076.72,
-    "ocadPago": 21882531.27,
+    "ocadPago": 21920039.15,
     "ocadDisponivel": 22879766.74
   },
   {
@@ -867,7 +867,7 @@
         "ocadAtualizado": 6597147.62,
         "ocadEmpenhado": 6597147.62,
         "ocadLiquidado": 6462392.85,
-        "ocadPago": 6269835.03,
+        "ocadPago": 6281549.27,
         "ocadDisponivel": 134754.77
       }
     ],
@@ -876,7 +876,7 @@
     "ocadAtualizado": 6597147.62,
     "ocadEmpenhado": 6597147.62,
     "ocadLiquidado": 6462392.85,
-    "ocadPago": 6269835.03,
+    "ocadPago": 6281549.27,
     "ocadDisponivel": 134754.77
   },
   {
@@ -900,7 +900,7 @@
         "ocadAtualizado": 762772.46,
         "ocadEmpenhado": 762772.46,
         "ocadLiquidado": 689043.52,
-        "ocadPago": 572483.43,
+        "ocadPago": 580537.94,
         "ocadDisponivel": 73728.94
       }
     ],
@@ -909,7 +909,7 @@
     "ocadAtualizado": 762772.46,
     "ocadEmpenhado": 762772.46,
     "ocadLiquidado": 689043.52,
-    "ocadPago": 572483.43,
+    "ocadPago": 580537.94,
     "ocadDisponivel": 73728.94
   },
   {
@@ -999,7 +999,7 @@
         "ocadAtualizado": 2494594.29,
         "ocadEmpenhado": 2494594.29,
         "ocadLiquidado": 2494594.29,
-        "ocadPago": 2490786.94,
+        "ocadPago": 2494594.29,
         "ocadDisponivel": 0
       }
     ],
@@ -1008,7 +1008,7 @@
     "ocadAtualizado": 2494594.29,
     "ocadEmpenhado": 2494594.29,
     "ocadLiquidado": 2494594.29,
-    "ocadPago": 2490786.94,
+    "ocadPago": 2494594.29,
     "ocadDisponivel": 0
   },
   {
@@ -1074,10 +1074,10 @@
         "dotacaoInicial": 22222460.7,
         "ocadInicial": 22222460.7,
         "ocadAtualizado": 22222460.7,
-        "ocadEmpenhado": 11072170.1,
-        "ocadLiquidado": 10994993.2,
-        "ocadPago": 10669205.4,
-        "ocadDisponivel": 11227467.5
+        "ocadEmpenhado": 11031183.04,
+        "ocadLiquidado": 10995244.69,
+        "ocadPago": 10669456.89,
+        "ocadDisponivel": 11227216.01
       },
       {
         "codigo": "15000100",
@@ -1096,10 +1096,10 @@
         "dotacaoInicial": 0,
         "ocadInicial": 0,
         "ocadAtualizado": 18508576.67,
-        "ocadEmpenhado": 18474521.5,
-        "ocadLiquidado": 18177144.54,
-        "ocadPago": 17569594.51,
-        "ocadDisponivel": 331432.13
+        "ocadEmpenhado": 18506489.54,
+        "ocadLiquidado": 18286478.54,
+        "ocadPago": 17798688.51,
+        "ocadDisponivel": 222098.13
       },
       {
         "codigo": "25010700",
@@ -1109,7 +1109,7 @@
         "ocadAtualizado": 2827526.7,
         "ocadEmpenhado": 1719305.99,
         "ocadLiquidado": 1719305.99,
-        "ocadPago": 1706399.99,
+        "ocadPago": 1706249.99,
         "ocadDisponivel": 1108220.71
       },
       {
@@ -1127,10 +1127,10 @@
     "dotacaoInicial": 22772460.7,
     "ocadInicial": 22772460.7,
     "ocadAtualizado": 43878966.65,
-    "ocadEmpenhado": 31585603.7,
-    "ocadLiquidado": 31211049.84,
-    "ocadPago": 30255196.01,
-    "ocadDisponivel": 12667916.81
+    "ocadEmpenhado": 31576584.68,
+    "ocadLiquidado": 31320635.33,
+    "ocadPago": 30484391.5,
+    "ocadDisponivel": 12558331.32
   },
   {
     "ano": 2026,
@@ -1195,7 +1195,7 @@
         "dotacaoInicial": 2196474.75,
         "ocadInicial": 790730.91,
         "ocadAtualizado": 727564.84,
-        "ocadEmpenhado": 131663.47,
+        "ocadEmpenhado": 130929.07,
         "ocadLiquidado": 130929.07,
         "ocadPago": 130345.87,
         "ocadDisponivel": 596635.77
@@ -1207,9 +1207,9 @@
         "ocadInicial": 328320,
         "ocadAtualizado": 328320,
         "ocadEmpenhado": 266071.32,
-        "ocadLiquidado": 0,
+        "ocadLiquidado": 266071.32,
         "ocadPago": 0,
-        "ocadDisponivel": 328320
+        "ocadDisponivel": 62248.68
       },
       {
         "codigo": "15000100",
@@ -1217,10 +1217,10 @@
         "dotacaoInicial": 470913,
         "ocadInicial": 169528.68,
         "ocadAtualizado": 153084.89,
-        "ocadEmpenhado": 153084.89,
-        "ocadLiquidado": 38237.33,
-        "ocadPago": 29208.28,
-        "ocadDisponivel": 114847.56
+        "ocadEmpenhado": 151994.81,
+        "ocadLiquidado": 38566.01,
+        "ocadPago": 37923.41,
+        "ocadDisponivel": 114518.88
       },
       {
         "codigo": "17010200",
@@ -1250,10 +1250,10 @@
         "dotacaoInicial": 0,
         "ocadInicial": 0,
         "ocadAtualizado": 1445650.66,
-        "ocadEmpenhado": 1087274.6,
-        "ocadLiquidado": 1023585.21,
-        "ocadPago": 1012840.65,
-        "ocadDisponivel": 422065.45
+        "ocadEmpenhado": 1078816.81,
+        "ocadLiquidado": 1024313.85,
+        "ocadPago": 1013304.33,
+        "ocadDisponivel": 421336.81
       },
       {
         "codigo": "27010200",
@@ -1281,10 +1281,10 @@
     "dotacaoInicial": 6949787.75,
     "ocadInicial": 2501923.59,
     "ocadAtualizado": 4073534.88,
-    "ocadEmpenhado": 1855597.25,
-    "ocadLiquidado": 1410254.57,
-    "ocadPago": 1389897.76,
-    "ocadDisponivel": 2663280.31
+    "ocadEmpenhado": 1845314.97,
+    "ocadLiquidado": 1677383.21,
+    "ocadPago": 1399076.57,
+    "ocadDisponivel": 2396151.67
   },
   {
     "ano": 2026,
@@ -1305,18 +1305,18 @@
         "dotacaoInicial": 15616587.01,
         "ocadInicial": 5621971.32,
         "ocadAtualizado": 5185317.89,
-        "ocadEmpenhado": 5185317.89,
+        "ocadEmpenhado": 5184783.17,
         "ocadLiquidado": 5146821.17,
-        "ocadPago": 5015624.39,
+        "ocadPago": 5021733.69,
         "ocadDisponivel": 38496.72
       }
     ],
     "dotacaoInicial": 15616587.01,
     "ocadInicial": 5621971.32,
     "ocadAtualizado": 5185317.89,
-    "ocadEmpenhado": 5185317.89,
+    "ocadEmpenhado": 5184783.17,
     "ocadLiquidado": 5146821.17,
-    "ocadPago": 5015624.39,
+    "ocadPago": 5021733.69,
     "ocadDisponivel": 38496.72
   },
   {
@@ -1472,7 +1472,7 @@
         "ocadAtualizado": 2373212.43,
         "ocadEmpenhado": 2372300.98,
         "ocadLiquidado": 2356866.26,
-        "ocadPago": 2119599.1,
+        "ocadPago": 2228088.24,
         "ocadDisponivel": 16346.17
       },
       {
@@ -1492,7 +1492,7 @@
     "ocadAtualizado": 2526464.43,
     "ocadEmpenhado": 2525552.98,
     "ocadLiquidado": 2510118.26,
-    "ocadPago": 2272851.1,
+    "ocadPago": 2381340.24,
     "ocadDisponivel": 16346.17
   },
   {
@@ -1681,7 +1681,7 @@
         "ocadAtualizado": 1051594.73,
         "ocadEmpenhado": 1049644.83,
         "ocadLiquidado": 1048250.2,
-        "ocadPago": 940975.16,
+        "ocadPago": 959529.99,
         "ocadDisponivel": 3344.53
       }
     ],
@@ -1690,7 +1690,7 @@
     "ocadAtualizado": 1051594.73,
     "ocadEmpenhado": 1049644.83,
     "ocadLiquidado": 1048250.2,
-    "ocadPago": 940975.16,
+    "ocadPago": 959529.99,
     "ocadDisponivel": 3344.53
   },
   {
@@ -1714,7 +1714,7 @@
         "ocadAtualizado": 7203891.36,
         "ocadEmpenhado": 7194837.65,
         "ocadLiquidado": 7166104.71,
-        "ocadPago": 6764621.77,
+        "ocadPago": 6852095.83,
         "ocadDisponivel": 37786.65
       },
       {
@@ -1734,7 +1734,7 @@
     "ocadAtualizado": 7212696.16,
     "ocadEmpenhado": 7200757.81,
     "ocadLiquidado": 7172024.88,
-    "ocadPago": 6770541.93,
+    "ocadPago": 6858015.99,
     "ocadDisponivel": 40671.28
   },
   {
@@ -1756,19 +1756,19 @@
         "dotacaoInicial": 195959097.3,
         "ocadInicial": 195959097.3,
         "ocadAtualizado": 193680909.67,
-        "ocadEmpenhado": 187029121.66,
-        "ocadLiquidado": 187029121.66,
+        "ocadEmpenhado": 184815274.73,
+        "ocadLiquidado": 184815274.73,
         "ocadPago": 184775863.54,
-        "ocadDisponivel": 6651788.01
+        "ocadDisponivel": 8865634.94
       }
     ],
     "dotacaoInicial": 195959097.3,
     "ocadInicial": 195959097.3,
     "ocadAtualizado": 193680909.67,
-    "ocadEmpenhado": 187029121.66,
-    "ocadLiquidado": 187029121.66,
+    "ocadEmpenhado": 184815274.73,
+    "ocadLiquidado": 184815274.73,
     "ocadPago": 184775863.54,
-    "ocadDisponivel": 6651788.01
+    "ocadDisponivel": 8865634.94
   },
   {
     "ano": 2026,
@@ -1832,11 +1832,11 @@
         "nome": "IDENT. DO PERC. APLIC. NA REMUN. PROF. DA EDUCAÇÃO BÁSICA",
         "dotacaoInicial": 875000000,
         "ocadInicial": 875000000,
-        "ocadAtualizado": 911032798.65,
-        "ocadEmpenhado": 906016983.67,
+        "ocadAtualizado": 911038854.2,
+        "ocadEmpenhado": 906018339.89,
         "ocadLiquidado": 906016983.67,
         "ocadPago": 905895014.5,
-        "ocadDisponivel": 5015814.98
+        "ocadDisponivel": 5021870.53
       },
       {
         "codigo": "15400300",
@@ -1852,11 +1852,11 @@
     ],
     "dotacaoInicial": 932500000,
     "ocadInicial": 932500000,
-    "ocadAtualizado": 976646175.07,
-    "ocadEmpenhado": 971630360.09,
+    "ocadAtualizado": 976652230.62,
+    "ocadEmpenhado": 971631716.31,
     "ocadLiquidado": 971630360.09,
     "ocadPago": 971508390.92,
-    "ocadDisponivel": 5015814.98
+    "ocadDisponivel": 5021870.53
   },
   {
     "ano": 2026,
@@ -2121,7 +2121,7 @@
         "ocadAtualizado": 4867976.2,
         "ocadEmpenhado": 4840727.27,
         "ocadLiquidado": 4840727.27,
-        "ocadPago": 4557250.86,
+        "ocadPago": 4562919.6,
         "ocadDisponivel": 27248.93
       }
     ],
@@ -2130,7 +2130,7 @@
     "ocadAtualizado": 4867976.2,
     "ocadEmpenhado": 4840727.27,
     "ocadLiquidado": 4840727.27,
-    "ocadPago": 4557250.86,
+    "ocadPago": 4562919.6,
     "ocadDisponivel": 27248.93
   },
   {
@@ -2154,7 +2154,7 @@
         "ocadAtualizado": 1443993.12,
         "ocadEmpenhado": 1415555.75,
         "ocadLiquidado": 1342309.22,
-        "ocadPago": 824862.64,
+        "ocadPago": 932711.7,
         "ocadDisponivel": 101683.9
       }
     ],
@@ -2163,7 +2163,7 @@
     "ocadAtualizado": 1443993.12,
     "ocadEmpenhado": 1415555.75,
     "ocadLiquidado": 1342309.22,
-    "ocadPago": 824862.64,
+    "ocadPago": 932711.7,
     "ocadDisponivel": 101683.9
   },
   {
@@ -2220,7 +2220,7 @@
         "ocadAtualizado": 15823358.7,
         "ocadEmpenhado": 15579701.04,
         "ocadLiquidado": 15174100.85,
-        "ocadPago": 12423504.73,
+        "ocadPago": 13307041.03,
         "ocadDisponivel": 649257.85
       }
     ],
@@ -2229,7 +2229,7 @@
     "ocadAtualizado": 15823358.7,
     "ocadEmpenhado": 15579701.04,
     "ocadLiquidado": 15174100.85,
-    "ocadPago": 12423504.73,
+    "ocadPago": 13307041.03,
     "ocadDisponivel": 649257.85
   },
   {
@@ -2571,9 +2571,9 @@
         "ocadInicial": 12600000,
         "ocadAtualizado": 13089562.86,
         "ocadEmpenhado": 13052397.31,
-        "ocadLiquidado": 12522297.22,
+        "ocadLiquidado": 12541156.9,
         "ocadPago": 9465044.96,
-        "ocadDisponivel": 567265.64
+        "ocadDisponivel": 548405.96
       },
       {
         "codigo": "15001002",
@@ -2591,9 +2591,9 @@
     "ocadInicial": 17280000,
     "ocadAtualizado": 22794982.67,
     "ocadEmpenhado": 22756002.26,
-    "ocadLiquidado": 22225902.17,
+    "ocadLiquidado": 22244761.85,
     "ocadPago": 19168649.91,
-    "ocadDisponivel": 569080.5
+    "ocadDisponivel": 550220.82
   },
   {
     "ano": 2026,
@@ -2670,18 +2670,18 @@
         "ocadInicial": 1800000,
         "ocadAtualizado": 1564479.33,
         "ocadEmpenhado": 1562186.13,
-        "ocadLiquidado": 1500530.49,
-        "ocadPago": 1403552.61,
-        "ocadDisponivel": 63948.84
+        "ocadLiquidado": 1511575.15,
+        "ocadPago": 1414597.28,
+        "ocadDisponivel": 52904.18
       }
     ],
     "dotacaoInicial": 37216624,
     "ocadInicial": 13397984.64,
     "ocadAtualizado": 14638250.86,
     "ocadEmpenhado": 14259365.82,
-    "ocadLiquidado": 14151744.59,
-    "ocadPago": 12999113.94,
-    "ocadDisponivel": 486506.27
+    "ocadLiquidado": 14162789.26,
+    "ocadPago": 13010158.61,
+    "ocadDisponivel": 475461.6
   },
   {
     "ano": 2026,
@@ -2858,7 +2858,7 @@
         "ocadAtualizado": 1055096.2,
         "ocadEmpenhado": 1055096.2,
         "ocadLiquidado": 1055096.2,
-        "ocadPago": 0,
+        "ocadPago": 26239.37,
         "ocadDisponivel": 0
       },
       {
@@ -2878,7 +2878,7 @@
     "ocadAtualizado": 1789574.8,
     "ocadEmpenhado": 1789574.8,
     "ocadLiquidado": 1789142.8,
-    "ocadPago": 734046.6,
+    "ocadPago": 760285.97,
     "ocadDisponivel": 432
   },
   {
@@ -2968,7 +2968,7 @@
         "ocadAtualizado": 1847623.24,
         "ocadEmpenhado": 1699620.21,
         "ocadLiquidado": 1505136.76,
-        "ocadPago": 1281471.76,
+        "ocadPago": 1296341.82,
         "ocadDisponivel": 342486.48
       },
       {
@@ -2990,7 +2990,7 @@
         "ocadAtualizado": 1512945.28,
         "ocadEmpenhado": 595947.64,
         "ocadLiquidado": 391148.37,
-        "ocadPago": 386593.83,
+        "ocadPago": 391148.37,
         "ocadDisponivel": 1121796.91
       },
       {
@@ -3020,11 +3020,11 @@
         "nome": "EMENDAS PARLAMENTARES INDIVIDUAIS",
         "dotacaoInicial": 1815000,
         "ocadInicial": 653400,
-        "ocadAtualizado": 2420640,
+        "ocadAtualizado": 2301228,
         "ocadEmpenhado": 990602.33,
-        "ocadLiquidado": 666857.66,
-        "ocadPago": 666857.66,
-        "ocadDisponivel": 1753782.34
+        "ocadLiquidado": 873050.37,
+        "ocadPago": 863977.89,
+        "ocadDisponivel": 1428177.63
       },
       {
         "codigo": "16013120",
@@ -3128,11 +3128,11 @@
     ],
     "dotacaoInicial": 55417687.98,
     "ocadInicial": 19950367.67,
-    "ocadAtualizado": 24786243.93,
+    "ocadAtualizado": 24666831.93,
     "ocadEmpenhado": 11937851.96,
-    "ocadLiquidado": 10623913.34,
-    "ocadPago": 8876465.82,
-    "ocadDisponivel": 14162330.59
+    "ocadLiquidado": 10830106.04,
+    "ocadPago": 9093010.65,
+    "ocadDisponivel": 13836725.89
   },
   {
     "ano": 2026,
@@ -3154,9 +3154,9 @@
         "ocadInicial": 65556900,
         "ocadAtualizado": 60735007.27,
         "ocadEmpenhado": 60735007.27,
-        "ocadLiquidado": 60592209.92,
-        "ocadPago": 60683726.52,
-        "ocadDisponivel": 142797.35
+        "ocadLiquidado": 60615633.32,
+        "ocadPago": 60707149.92,
+        "ocadDisponivel": 119373.95
       },
       {
         "codigo": "15001002",
@@ -3166,7 +3166,7 @@
         "ocadAtualizado": 72215342.06,
         "ocadEmpenhado": 72215342.06,
         "ocadLiquidado": 72184619.06,
-        "ocadPago": 70894911.44,
+        "ocadPago": 70905748.56,
         "ocadDisponivel": 30723
       },
       {
@@ -3174,22 +3174,22 @@
         "nome": "COMP. PAGAMENTO DO PISO SALARIAL DA ENFERMAGEM",
         "dotacaoInicial": 3231000,
         "ocadInicial": 1163160,
-        "ocadAtualizado": 4100636.47,
+        "ocadAtualizado": 4429918.8,
         "ocadEmpenhado": 4100636.47,
         "ocadLiquidado": 3783832.49,
         "ocadPago": 3783832.49,
-        "ocadDisponivel": 316803.98
+        "ocadDisponivel": 646086.31
       },
       {
         "codigo": "16003110",
         "nome": "EMENDAS PARLAMENTARES INDIVIDUAIS",
         "dotacaoInicial": 1288000,
         "ocadInicial": 463680,
-        "ocadAtualizado": 366745.27,
-        "ocadEmpenhado": 0,
+        "ocadAtualizado": 1878745.27,
+        "ocadEmpenhado": 1080000,
         "ocadLiquidado": 0,
         "ocadPago": 0,
-        "ocadDisponivel": 366745.27
+        "ocadDisponivel": 1878745.27
       },
       {
         "codigo": "16003120",
@@ -3238,11 +3238,11 @@
     ],
     "dotacaoInicial": 294402346.88,
     "ocadInicial": 105984844.88,
-    "ocadAtualizado": 140221151.67,
-    "ocadEmpenhado": 138301753.05,
-    "ocadLiquidado": 137811428.72,
-    "ocadPago": 136613237.7,
-    "ocadDisponivel": 2409722.95
+    "ocadAtualizado": 142062433.99,
+    "ocadEmpenhado": 139381753.05,
+    "ocadLiquidado": 137834852.12,
+    "ocadPago": 136647498.23,
+    "ocadDisponivel": 4227581.87
   },
   {
     "ano": 2026,
@@ -3263,10 +3263,10 @@
         "dotacaoInicial": 43002000,
         "ocadInicial": 15480720,
         "ocadAtualizado": 15089498.29,
-        "ocadEmpenhado": 15080300.49,
-        "ocadLiquidado": 15067846.16,
-        "ocadPago": 14906741.82,
-        "ocadDisponivel": 21652.13
+        "ocadEmpenhado": 15080444.49,
+        "ocadLiquidado": 15068882.96,
+        "ocadPago": 14995719.42,
+        "ocadDisponivel": 20615.33
       },
       {
         "codigo": "16000400",
@@ -3285,10 +3285,10 @@
         "dotacaoInicial": 1449000,
         "ocadInicial": 521640,
         "ocadAtualizado": 661979.19,
-        "ocadEmpenhado": 602854.09,
-        "ocadLiquidado": 361574.76,
+        "ocadEmpenhado": 660346.96,
+        "ocadLiquidado": 510458.16,
         "ocadPago": 0,
-        "ocadDisponivel": 300404.43
+        "ocadDisponivel": 151521.03
       },
       {
         "codigo": "16003120",
@@ -3331,17 +3331,17 @@
         "ocadAtualizado": 908651.22,
         "ocadEmpenhado": 908651.22,
         "ocadLiquidado": 908445.12,
-        "ocadPago": 907342.32,
+        "ocadPago": 908445.12,
         "ocadDisponivel": 206.1
       }
     ],
     "dotacaoInicial": 52856340.14,
     "ocadInicial": 19028282.45,
     "ocadAtualizado": 24144302.88,
-    "ocadEmpenhado": 22487441.81,
-    "ocadLiquidado": 22233502.05,
-    "ocadPago": 21639758.25,
-    "ocadDisponivel": 1910800.83
+    "ocadEmpenhado": 22545078.68,
+    "ocadLiquidado": 22383422.25,
+    "ocadPago": 21729838.65,
+    "ocadDisponivel": 1760880.63
   },
   {
     "ano": 2026,
@@ -3595,7 +3595,7 @@
         "ocadAtualizado": 253800,
         "ocadEmpenhado": 86635.02,
         "ocadLiquidado": 83579.97,
-        "ocadPago": 80524.92,
+        "ocadPago": 83579.97,
         "ocadDisponivel": 170220.03
       }
     ],
@@ -3604,7 +3604,7 @@
     "ocadAtualizado": 253800,
     "ocadEmpenhado": 86635.02,
     "ocadLiquidado": 83579.97,
-    "ocadPago": 80524.92,
+    "ocadPago": 83579.97,
     "ocadDisponivel": 170220.03
   },
   {
@@ -3637,10 +3637,10 @@
         "dotacaoInicial": 1602000,
         "ocadInicial": 576720,
         "ocadAtualizado": 540669.86,
-        "ocadEmpenhado": 539489.06,
-        "ocadLiquidado": 421743.4,
-        "ocadPago": 392707.36,
-        "ocadDisponivel": 118926.46
+        "ocadEmpenhado": 540237.86,
+        "ocadLiquidado": 422492.2,
+        "ocadPago": 403113.43,
+        "ocadDisponivel": 118177.66
       },
       {
         "codigo": "16003110",
@@ -3690,10 +3690,10 @@
     "dotacaoInicial": 6180000,
     "ocadInicial": 2224800,
     "ocadAtualizado": 1236189.86,
-    "ocadEmpenhado": 539489.06,
-    "ocadLiquidado": 421743.4,
-    "ocadPago": 392707.36,
-    "ocadDisponivel": 814446.46
+    "ocadEmpenhado": 540237.86,
+    "ocadLiquidado": 422492.2,
+    "ocadPago": 403113.43,
+    "ocadDisponivel": 813697.66
   },
   {
     "ano": 2026,
@@ -3749,7 +3749,7 @@
         "ocadAtualizado": 126696.93,
         "ocadEmpenhado": 126696.93,
         "ocadLiquidado": 99424.21,
-        "ocadPago": 92982.46,
+        "ocadPago": 99424.21,
         "ocadDisponivel": 27272.72
       }
     ],
@@ -3758,7 +3758,7 @@
     "ocadAtualizado": 126696.93,
     "ocadEmpenhado": 126696.93,
     "ocadLiquidado": 99424.21,
-    "ocadPago": 92982.46,
+    "ocadPago": 99424.21,
     "ocadDisponivel": 27272.72
   },
   {
@@ -3780,10 +3780,10 @@
         "dotacaoInicial": 181052000,
         "ocadInicial": 65178720,
         "ocadAtualizado": 102596984.65,
-        "ocadEmpenhado": 102353707.71,
-        "ocadLiquidado": 94948168.68,
-        "ocadPago": 88136003.08,
-        "ocadDisponivel": 7648815.97
+        "ocadEmpenhado": 102479707.71,
+        "ocadLiquidado": 95165683.38,
+        "ocadPago": 88335066.23,
+        "ocadDisponivel": 7431301.27
       },
       {
         "codigo": "16350100",
@@ -3792,9 +3792,9 @@
         "ocadInicial": 4404894.91,
         "ocadAtualizado": 2272803.19,
         "ocadEmpenhado": 2236665.73,
-        "ocadLiquidado": 1997301.34,
-        "ocadPago": 1911514.18,
-        "ocadDisponivel": 275501.85
+        "ocadLiquidado": 1999508.94,
+        "ocadPago": 1933170.64,
+        "ocadDisponivel": 273294.25
       },
       {
         "codigo": "16000400",
@@ -3802,21 +3802,21 @@
         "dotacaoInicial": 7003000,
         "ocadInicial": 2521080,
         "ocadAtualizado": 52729058.79,
-        "ocadEmpenhado": 52319815.49,
-        "ocadLiquidado": 48947447.75,
-        "ocadPago": 42589672.28,
-        "ocadDisponivel": 3781611.04
+        "ocadEmpenhado": 52333822.72,
+        "ocadLiquidado": 49128644.8,
+        "ocadPago": 43228836.96,
+        "ocadDisponivel": 3600413.99
       },
       {
         "codigo": "16003110",
         "nome": "EMENDAS PARLAMENTARES INDIVIDUAIS",
         "dotacaoInicial": 1610000,
         "ocadInicial": 579600,
-        "ocadAtualizado": 1836268.25,
-        "ocadEmpenhado": 1598082.4,
-        "ocadLiquidado": 575122.6,
-        "ocadPago": 224741.35,
-        "ocadDisponivel": 1261145.65
+        "ocadAtualizado": 7092505.34,
+        "ocadEmpenhado": 2804338.99,
+        "ocadLiquidado": 1654605.93,
+        "ocadPago": 414695.51,
+        "ocadDisponivel": 5437899.41
       },
       {
         "codigo": "16003120",
@@ -3854,11 +3854,11 @@
     ],
     "dotacaoInicial": 206730819.19,
     "ocadInicial": 74423094.91,
-    "ocadAtualizado": 161173914.88,
-    "ocadEmpenhado": 158508271.33,
-    "ocadLiquidado": 146468040.37,
-    "ocadPago": 132861930.89,
-    "ocadDisponivel": 14705874.51
+    "ocadAtualizado": 166430151.97,
+    "ocadEmpenhado": 159854535.16,
+    "ocadLiquidado": 147948443.06,
+    "ocadPago": 133911769.34,
+    "ocadDisponivel": 18481708.91
   },
   {
     "ano": 2026,
@@ -3946,9 +3946,9 @@
         "ocadInicial": 682920,
         "ocadAtualizado": 682920,
         "ocadEmpenhado": 466444.8,
-        "ocadLiquidado": 462614.4,
-        "ocadPago": 462614.4,
-        "ocadDisponivel": 220305.6
+        "ocadLiquidado": 466444.8,
+        "ocadPago": 466444.8,
+        "ocadDisponivel": 216475.2
       },
       {
         "codigo": "16000400",
@@ -4076,9 +4076,9 @@
     "ocadInicial": 9661374,
     "ocadAtualizado": 6485378.13,
     "ocadEmpenhado": 2919338.89,
-    "ocadLiquidado": 2897998.56,
-    "ocadPago": 2079255.51,
-    "ocadDisponivel": 3587379.57
+    "ocadLiquidado": 2901828.96,
+    "ocadPago": 2083085.91,
+    "ocadDisponivel": 3583549.17
   },
   {
     "ano": 2026,
@@ -4099,10 +4099,10 @@
         "dotacaoInicial": 25972376.86,
         "ocadInicial": 9350055.67,
         "ocadAtualizado": 12282708.3,
-        "ocadEmpenhado": 12147502.87,
-        "ocadLiquidado": 11632695.5,
-        "ocadPago": 11013899.19,
-        "ocadDisponivel": 650012.8
+        "ocadEmpenhado": 11975846.64,
+        "ocadLiquidado": 11633829.95,
+        "ocadPago": 11058636.01,
+        "ocadDisponivel": 648878.35
       },
       {
         "codigo": "16000400",
@@ -4112,7 +4112,7 @@
         "ocadAtualizado": 5465522.58,
         "ocadEmpenhado": 5454689.49,
         "ocadLiquidado": 5221906.1,
-        "ocadPago": 4150845.96,
+        "ocadPago": 4153616.57,
         "ocadDisponivel": 243616.48
       },
       {
@@ -4164,11 +4164,11 @@
         "nome": "COMP. PAGAMENTO DO PISO SALARIAL DA ENFERMAGEM",
         "dotacaoInicial": 1000000,
         "ocadInicial": 360000,
-        "ocadAtualizado": 329282.33,
+        "ocadAtualizado": 0,
         "ocadEmpenhado": 0,
         "ocadLiquidado": 0,
         "ocadPago": 0,
-        "ocadDisponivel": 329282.33
+        "ocadDisponivel": 0
       },
       {
         "codigo": "16350100",
@@ -4178,17 +4178,17 @@
         "ocadAtualizado": 493520.62,
         "ocadEmpenhado": 460674.59,
         "ocadLiquidado": 449290.02,
-        "ocadPago": 429101.73,
+        "ocadPago": 442413.36,
         "ocadDisponivel": 44230.6
       }
     ],
     "dotacaoInicial": 41347512.67,
     "ocadInicial": 14885104.56,
-    "ocadAtualizado": 20309833.84,
-    "ocadEmpenhado": 18062866.94,
-    "ocadLiquidado": 17303891.62,
-    "ocadPago": 15593846.88,
-    "ocadDisponivel": 3005942.22
+    "ocadAtualizado": 19980551.51,
+    "ocadEmpenhado": 17891210.71,
+    "ocadLiquidado": 17305026.07,
+    "ocadPago": 15654665.93,
+    "ocadDisponivel": 2675525.44
   },
   {
     "ano": 2026,
@@ -4210,9 +4210,9 @@
         "ocadInicial": 376200,
         "ocadAtualizado": 529120.58,
         "ocadEmpenhado": 529120.58,
-        "ocadLiquidado": 181323.37,
-        "ocadPago": 180507,
-        "ocadDisponivel": 347797.21
+        "ocadLiquidado": 190125.37,
+        "ocadPago": 181323.37,
+        "ocadDisponivel": 338995.21
       },
       {
         "codigo": "16000400",
@@ -4230,9 +4230,9 @@
     "ocadInicial": 683280,
     "ocadAtualizado": 1033544.27,
     "ocadEmpenhado": 1033544.27,
-    "ocadLiquidado": 685740.51,
-    "ocadPago": 681718.92,
-    "ocadDisponivel": 347803.76
+    "ocadLiquidado": 694542.51,
+    "ocadPago": 682535.29,
+    "ocadDisponivel": 339001.76
   },
   {
     "ano": 2026,
@@ -4252,19 +4252,19 @@
         "nome": "SUS - MANUTENÇÃO",
         "dotacaoInicial": 1100000,
         "ocadInicial": 396000,
-        "ocadAtualizado": 228139.78,
-        "ocadEmpenhado": 228139.78,
-        "ocadLiquidado": 221509.25,
-        "ocadPago": 221509.25,
+        "ocadAtualizado": 228758.08,
+        "ocadEmpenhado": 228758.08,
+        "ocadLiquidado": 222127.55,
+        "ocadPago": 222127.55,
         "ocadDisponivel": 6630.53
       }
     ],
     "dotacaoInicial": 1100000,
     "ocadInicial": 396000,
-    "ocadAtualizado": 228139.78,
-    "ocadEmpenhado": 228139.78,
-    "ocadLiquidado": 221509.25,
-    "ocadPago": 221509.25,
+    "ocadAtualizado": 228758.08,
+    "ocadEmpenhado": 228758.08,
+    "ocadLiquidado": 222127.55,
+    "ocadPago": 222127.55,
     "ocadDisponivel": 6630.53
   },
   {
@@ -4286,7 +4286,7 @@
         "dotacaoInicial": 2962000,
         "ocadInicial": 1066320,
         "ocadAtualizado": 1208250.08,
-        "ocadEmpenhado": 1024800.09,
+        "ocadEmpenhado": 1118131.35,
         "ocadLiquidado": 978850.77,
         "ocadPago": 972449.8,
         "ocadDisponivel": 229399.31
@@ -4295,7 +4295,7 @@
     "dotacaoInicial": 2962000,
     "ocadInicial": 1066320,
     "ocadAtualizado": 1208250.08,
-    "ocadEmpenhado": 1024800.09,
+    "ocadEmpenhado": 1118131.35,
     "ocadLiquidado": 978850.77,
     "ocadPago": 972449.8,
     "ocadDisponivel": 229399.31
@@ -4332,7 +4332,7 @@
         "ocadAtualizado": 2723653.52,
         "ocadEmpenhado": 2723653.52,
         "ocadLiquidado": 2245579.55,
-        "ocadPago": 1828088.49,
+        "ocadPago": 1831832.49,
         "ocadDisponivel": 478073.97
       },
       {
@@ -4340,20 +4340,20 @@
         "nome": "OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS OU REPASSES DA UNIÃO",
         "dotacaoInicial": 800000,
         "ocadInicial": 288000,
-        "ocadAtualizado": 3364759.88,
+        "ocadAtualizado": 3787267.24,
         "ocadEmpenhado": 2378906.8,
         "ocadLiquidado": 596027.57,
         "ocadPago": 474809.28,
-        "ocadDisponivel": 2768732.31
+        "ocadDisponivel": 3191239.67
       }
     ],
     "dotacaoInicial": 11244842.2,
     "ocadInicial": 4048143.19,
-    "ocadAtualizado": 8801676.59,
+    "ocadAtualizado": 9224183.95,
     "ocadEmpenhado": 7133535.87,
     "ocadLiquidado": 4068748.65,
-    "ocadPago": 3530039.3,
-    "ocadDisponivel": 4732927.94
+    "ocadPago": 3533783.3,
+    "ocadDisponivel": 5155435.3
   },
   {
     "ano": 2026,
@@ -4529,18 +4529,18 @@
         "ocadInicial": 2711520,
         "ocadAtualizado": 5381314.51,
         "ocadEmpenhado": 5379874.51,
-        "ocadLiquidado": 4815172.54,
-        "ocadPago": 3604541.71,
-        "ocadDisponivel": 566141.97
+        "ocadLiquidado": 4962900.67,
+        "ocadPago": 3851413.38,
+        "ocadDisponivel": 418413.84
       }
     ],
     "dotacaoInicial": 7532000,
     "ocadInicial": 2711520,
     "ocadAtualizado": 5381314.51,
     "ocadEmpenhado": 5379874.51,
-    "ocadLiquidado": 4815172.54,
-    "ocadPago": 3604541.71,
-    "ocadDisponivel": 566141.97
+    "ocadLiquidado": 4962900.67,
+    "ocadPago": 3851413.38,
+    "ocadDisponivel": 418413.84
   },
   {
     "ano": 2026,
@@ -4560,20 +4560,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 220000,
         "ocadInicial": 79200,
-        "ocadAtualizado": 72000,
+        "ocadAtualizado": 64873.96,
         "ocadEmpenhado": 19144.41,
         "ocadLiquidado": 19144.41,
         "ocadPago": 19144.41,
-        "ocadDisponivel": 52855.59
+        "ocadDisponivel": 45729.55
       }
     ],
     "dotacaoInicial": 220000,
     "ocadInicial": 79200,
-    "ocadAtualizado": 72000,
+    "ocadAtualizado": 64873.96,
     "ocadEmpenhado": 19144.41,
     "ocadLiquidado": 19144.41,
     "ocadPago": 19144.41,
-    "ocadDisponivel": 52855.59
+    "ocadDisponivel": 45729.55
   },
   {
     "ano": 2026,
@@ -4593,20 +4593,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 190000,
         "ocadInicial": 68400,
-        "ocadAtualizado": 28307.27,
+        "ocadAtualizado": 20760.91,
         "ocadEmpenhado": 20760.91,
         "ocadLiquidado": 20622.57,
-        "ocadPago": 19798.17,
-        "ocadDisponivel": 7684.7
+        "ocadPago": 20622.57,
+        "ocadDisponivel": 138.34
       }
     ],
     "dotacaoInicial": 190000,
     "ocadInicial": 68400,
-    "ocadAtualizado": 28307.27,
+    "ocadAtualizado": 20760.91,
     "ocadEmpenhado": 20760.91,
     "ocadLiquidado": 20622.57,
-    "ocadPago": 19798.17,
-    "ocadDisponivel": 7684.7
+    "ocadPago": 20622.57,
+    "ocadDisponivel": 138.34
   },
   {
     "ano": 2026,
@@ -4802,11 +4802,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 5640000,
         "ocadInicial": 2030400,
-        "ocadAtualizado": 141910.19,
+        "ocadAtualizado": 132698.37,
         "ocadEmpenhado": 132698.37,
-        "ocadLiquidado": 127152.57,
+        "ocadLiquidado": 127657.57,
         "ocadPago": 118774.73,
-        "ocadDisponivel": 14757.62
+        "ocadDisponivel": 5040.8
       },
       {
         "codigo": "16650200",
@@ -4822,11 +4822,11 @@
     ],
     "dotacaoInicial": 8140000,
     "ocadInicial": 2930400,
-    "ocadAtualizado": 699318.52,
+    "ocadAtualizado": 690106.69,
     "ocadEmpenhado": 132698.37,
-    "ocadLiquidado": 127152.57,
+    "ocadLiquidado": 127657.57,
     "ocadPago": 118774.73,
-    "ocadDisponivel": 572165.95
+    "ocadDisponivel": 562449.12
   },
   {
     "ano": 2026,
@@ -4846,20 +4846,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 190000,
         "ocadInicial": 68400,
-        "ocadAtualizado": 60923.65,
+        "ocadAtualizado": 41972.7,
         "ocadEmpenhado": 41972.7,
         "ocadLiquidado": 40475.46,
-        "ocadPago": 36931.63,
-        "ocadDisponivel": 20448.19
+        "ocadPago": 37267.15,
+        "ocadDisponivel": 1497.24
       }
     ],
     "dotacaoInicial": 190000,
     "ocadInicial": 68400,
-    "ocadAtualizado": 60923.65,
+    "ocadAtualizado": 41972.7,
     "ocadEmpenhado": 41972.7,
     "ocadLiquidado": 40475.46,
-    "ocadPago": 36931.63,
-    "ocadDisponivel": 20448.19
+    "ocadPago": 37267.15,
+    "ocadDisponivel": 1497.24
   },
   {
     "ano": 2026,
@@ -4879,20 +4879,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 580000,
         "ocadInicial": 208800,
-        "ocadAtualizado": 215342.82,
+        "ocadAtualizado": 209677.74,
         "ocadEmpenhado": 209677.74,
-        "ocadLiquidado": 198323.92,
-        "ocadPago": 175719.57,
-        "ocadDisponivel": 17018.9
+        "ocadLiquidado": 198907.47,
+        "ocadPago": 176003.16,
+        "ocadDisponivel": 10770.27
       }
     ],
     "dotacaoInicial": 580000,
     "ocadInicial": 208800,
-    "ocadAtualizado": 215342.82,
+    "ocadAtualizado": 209677.74,
     "ocadEmpenhado": 209677.74,
-    "ocadLiquidado": 198323.92,
-    "ocadPago": 175719.57,
-    "ocadDisponivel": 17018.9
+    "ocadLiquidado": 198907.47,
+    "ocadPago": 176003.16,
+    "ocadDisponivel": 10770.27
   },
   {
     "ano": 2026,
@@ -4912,20 +4912,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 100000,
         "ocadInicial": 36000,
-        "ocadAtualizado": 54688.59,
+        "ocadAtualizado": 53987.03,
         "ocadEmpenhado": 53987.03,
-        "ocadLiquidado": 42044.94,
+        "ocadLiquidado": 53838.54,
         "ocadPago": 38641.46,
-        "ocadDisponivel": 12643.65
+        "ocadDisponivel": 148.49
       }
     ],
     "dotacaoInicial": 100000,
     "ocadInicial": 36000,
-    "ocadAtualizado": 54688.59,
+    "ocadAtualizado": 53987.03,
     "ocadEmpenhado": 53987.03,
-    "ocadLiquidado": 42044.94,
+    "ocadLiquidado": 53838.54,
     "ocadPago": 38641.46,
-    "ocadDisponivel": 12643.65
+    "ocadDisponivel": 148.49
   },
   {
     "ano": 2026,
@@ -4945,20 +4945,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 100000,
         "ocadInicial": 36000,
-        "ocadAtualizado": 18532.98,
+        "ocadAtualizado": 16869.09,
         "ocadEmpenhado": 16869.09,
         "ocadLiquidado": 10117.03,
-        "ocadPago": 7312.71,
-        "ocadDisponivel": 8415.95
+        "ocadPago": 9298.65,
+        "ocadDisponivel": 6752.06
       }
     ],
     "dotacaoInicial": 100000,
     "ocadInicial": 36000,
-    "ocadAtualizado": 18532.98,
+    "ocadAtualizado": 16869.09,
     "ocadEmpenhado": 16869.09,
     "ocadLiquidado": 10117.03,
-    "ocadPago": 7312.71,
-    "ocadDisponivel": 8415.95
+    "ocadPago": 9298.65,
+    "ocadDisponivel": 6752.06
   },
   {
     "ano": 2026,
@@ -4978,11 +4978,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 190000,
         "ocadInicial": 68400,
-        "ocadAtualizado": 19130.31,
+        "ocadAtualizado": 11263.86,
         "ocadEmpenhado": 11263.86,
-        "ocadLiquidado": 10371.36,
-        "ocadPago": 8892.21,
-        "ocadDisponivel": 8758.95
+        "ocadLiquidado": 10399.86,
+        "ocadPago": 10025.76,
+        "ocadDisponivel": 864
       },
       {
         "codigo": "26650200",
@@ -5009,11 +5009,11 @@
     ],
     "dotacaoInicial": 190000,
     "ocadInicial": 68400,
-    "ocadAtualizado": 342008.11,
+    "ocadAtualizado": 334141.66,
     "ocadEmpenhado": 333670.96,
-    "ocadLiquidado": 332778.46,
-    "ocadPago": 331299.31,
-    "ocadDisponivel": 9229.65
+    "ocadLiquidado": 332806.96,
+    "ocadPago": 332432.86,
+    "ocadDisponivel": 1334.7
   },
   {
     "ano": 2026,
@@ -5033,20 +5033,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 280000,
         "ocadInicial": 100800,
-        "ocadAtualizado": 79190.17,
+        "ocadAtualizado": 69220.49,
         "ocadEmpenhado": 69220.49,
-        "ocadLiquidado": 65658.62,
+        "ocadLiquidado": 66626.97,
         "ocadPago": 62629.42,
-        "ocadDisponivel": 13531.55
+        "ocadDisponivel": 2593.52
       }
     ],
     "dotacaoInicial": 280000,
     "ocadInicial": 100800,
-    "ocadAtualizado": 79190.17,
+    "ocadAtualizado": 69220.49,
     "ocadEmpenhado": 69220.49,
-    "ocadLiquidado": 65658.62,
+    "ocadLiquidado": 66626.97,
     "ocadPago": 62629.42,
-    "ocadDisponivel": 13531.55
+    "ocadDisponivel": 2593.52
   },
   {
     "ano": 2026,
@@ -5066,20 +5066,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 100000,
         "ocadInicial": 36000,
-        "ocadAtualizado": 8445.15,
+        "ocadAtualizado": 7089.52,
         "ocadEmpenhado": 7089.52,
         "ocadLiquidado": 7089.52,
         "ocadPago": 6296.94,
-        "ocadDisponivel": 1355.63
+        "ocadDisponivel": 0
       }
     ],
     "dotacaoInicial": 100000,
     "ocadInicial": 36000,
-    "ocadAtualizado": 8445.15,
+    "ocadAtualizado": 7089.52,
     "ocadEmpenhado": 7089.52,
     "ocadLiquidado": 7089.52,
     "ocadPago": 6296.94,
-    "ocadDisponivel": 1355.63
+    "ocadDisponivel": 0
   },
   {
     "ano": 2026,
@@ -5099,11 +5099,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 200000,
         "ocadInicial": 72000,
-        "ocadAtualizado": 47233.8,
+        "ocadAtualizado": 19025.58,
         "ocadEmpenhado": 19025.58,
-        "ocadLiquidado": 16989.32,
+        "ocadLiquidado": 18140.17,
         "ocadPago": 16660.81,
-        "ocadDisponivel": 30244.48
+        "ocadDisponivel": 885.41
       },
       {
         "codigo": "27063110",
@@ -5119,11 +5119,11 @@
     ],
     "dotacaoInicial": 200000,
     "ocadInicial": 72000,
-    "ocadAtualizado": 65593.8,
+    "ocadAtualizado": 37385.58,
     "ocadEmpenhado": 19025.58,
-    "ocadLiquidado": 16989.32,
+    "ocadLiquidado": 18140.17,
     "ocadPago": 16660.81,
-    "ocadDisponivel": 48604.48
+    "ocadDisponivel": 19245.41
   },
   {
     "ano": 2026,
@@ -5143,11 +5143,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 100000,
         "ocadInicial": 36000,
-        "ocadAtualizado": 111634.63,
+        "ocadAtualizado": 2340,
         "ocadEmpenhado": 2340,
         "ocadLiquidado": 1825.2,
         "ocadPago": 1825.2,
-        "ocadDisponivel": 109809.43
+        "ocadDisponivel": 514.8
       },
       {
         "codigo": "27063110",
@@ -5163,11 +5163,11 @@
     ],
     "dotacaoInicial": 100000,
     "ocadInicial": 36000,
-    "ocadAtualizado": 216754.63,
+    "ocadAtualizado": 107460,
     "ocadEmpenhado": 2340,
     "ocadLiquidado": 1825.2,
     "ocadPago": 1825.2,
-    "ocadDisponivel": 214929.43
+    "ocadDisponivel": 105634.8
   },
   {
     "ano": 2026,
@@ -5187,11 +5187,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 1060000,
         "ocadInicial": 381600,
-        "ocadAtualizado": 721291.62,
+        "ocadAtualizado": 717691.62,
         "ocadEmpenhado": 717691.62,
         "ocadLiquidado": 716504.52,
         "ocadPago": 716504.52,
-        "ocadDisponivel": 4787.1
+        "ocadDisponivel": 1187.1
       },
       {
         "codigo": "17000200",
@@ -5207,11 +5207,11 @@
     ],
     "dotacaoInicial": 2060000,
     "ocadInicial": 741600,
-    "ocadAtualizado": 1081291.62,
+    "ocadAtualizado": 1077691.62,
     "ocadEmpenhado": 1002495.78,
     "ocadLiquidado": 1001308.68,
     "ocadPago": 1001308.68,
-    "ocadDisponivel": 79982.94
+    "ocadDisponivel": 76382.94
   },
   {
     "ano": 2026,
@@ -5231,11 +5231,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 860000,
         "ocadInicial": 860000,
-        "ocadAtualizado": 733875.25,
+        "ocadAtualizado": 725387.02,
         "ocadEmpenhado": 725387.02,
         "ocadLiquidado": 723785.82,
         "ocadPago": 715010.74,
-        "ocadDisponivel": 10089.43
+        "ocadDisponivel": 1601.2
       },
       {
         "codigo": "17000200",
@@ -5251,11 +5251,11 @@
     ],
     "dotacaoInicial": 1560000,
     "ocadInicial": 1560000,
-    "ocadAtualizado": 2383906.43,
+    "ocadAtualizado": 2375418.2,
     "ocadEmpenhado": 1700402.61,
     "ocadLiquidado": 1698801.41,
     "ocadPago": 1690026.33,
-    "ocadDisponivel": 685105.02
+    "ocadDisponivel": 676616.79
   },
   {
     "ano": 2026,
@@ -5275,11 +5275,11 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 600000,
         "ocadInicial": 216000,
-        "ocadAtualizado": 37334.89,
+        "ocadAtualizado": 29291.41,
         "ocadEmpenhado": 29291.41,
         "ocadLiquidado": 29291.41,
         "ocadPago": 815.4,
-        "ocadDisponivel": 8043.48
+        "ocadDisponivel": 0
       },
       {
         "codigo": "17540501",
@@ -5295,11 +5295,11 @@
     ],
     "dotacaoInicial": 900000,
     "ocadInicial": 324000,
-    "ocadAtualizado": 145334.89,
+    "ocadAtualizado": 137291.41,
     "ocadEmpenhado": 29291.41,
     "ocadLiquidado": 29291.41,
     "ocadPago": 815.4,
-    "ocadDisponivel": 116043.48
+    "ocadDisponivel": 108000
   },
   {
     "ano": 2026,
@@ -5319,20 +5319,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 500000,
         "ocadInicial": 500000,
-        "ocadAtualizado": 482852.93,
+        "ocadAtualizado": 456984.35,
         "ocadEmpenhado": 456984.35,
         "ocadLiquidado": 444888.53,
         "ocadPago": 431449.23,
-        "ocadDisponivel": 37964.4
+        "ocadDisponivel": 12095.82
       }
     ],
     "dotacaoInicial": 500000,
     "ocadInicial": 500000,
-    "ocadAtualizado": 482852.93,
+    "ocadAtualizado": 456984.35,
     "ocadEmpenhado": 456984.35,
     "ocadLiquidado": 444888.53,
     "ocadPago": 431449.23,
-    "ocadDisponivel": 37964.4
+    "ocadDisponivel": 12095.82
   },
   {
     "ano": 2026,
@@ -5520,7 +5520,7 @@
         "ocadAtualizado": 197640,
         "ocadEmpenhado": 146288.92,
         "ocadLiquidado": 89473.53,
-        "ocadPago": 70141.2,
+        "ocadPago": 77613.81,
         "ocadDisponivel": 108166.47
       }
     ],
@@ -5529,7 +5529,7 @@
     "ocadAtualizado": 197640,
     "ocadEmpenhado": 146288.92,
     "ocadLiquidado": 89473.53,
-    "ocadPago": 70141.2,
+    "ocadPago": 77613.81,
     "ocadDisponivel": 108166.47
   },
   {
@@ -5552,9 +5552,9 @@
         "ocadInicial": 126000,
         "ocadAtualizado": 144000,
         "ocadEmpenhado": 120882.06,
-        "ocadLiquidado": 85479.24,
-        "ocadPago": 83038.61,
-        "ocadDisponivel": 58520.76
+        "ocadLiquidado": 86127.67,
+        "ocadPago": 85558.51,
+        "ocadDisponivel": 57872.33
       },
       {
         "codigo": "15000100",
@@ -5583,9 +5583,9 @@
     "ocadInicial": 136800,
     "ocadAtualizado": 210977.52,
     "ocadEmpenhado": 154336.03,
-    "ocadLiquidado": 115172.63,
-    "ocadPago": 112731.99,
-    "ocadDisponivel": 95804.89
+    "ocadLiquidado": 115821.06,
+    "ocadPago": 115251.9,
+    "ocadDisponivel": 95156.46
   },
   {
     "ano": 2026,
@@ -5608,7 +5608,7 @@
         "ocadAtualizado": 90000,
         "ocadEmpenhado": 54920.34,
         "ocadLiquidado": 48985.93,
-        "ocadPago": 44104.23,
+        "ocadPago": 45753.03,
         "ocadDisponivel": 41014.07
       }
     ],
@@ -5617,7 +5617,7 @@
     "ocadAtualizado": 90000,
     "ocadEmpenhado": 54920.34,
     "ocadLiquidado": 48985.93,
-    "ocadPago": 44104.23,
+    "ocadPago": 45753.03,
     "ocadDisponivel": 41014.07
   },
   {
@@ -5640,9 +5640,9 @@
         "ocadInicial": 349200,
         "ocadAtualizado": 151751.75,
         "ocadEmpenhado": 128524.32,
-        "ocadLiquidado": 123226.2,
+        "ocadLiquidado": 123960.24,
         "ocadPago": 115282.91,
-        "ocadDisponivel": 28525.55
+        "ocadDisponivel": 27791.51
       },
       {
         "codigo": "16603110",
@@ -5682,9 +5682,9 @@
     "ocadInicial": 529200,
     "ocadAtualizado": 348719.23,
     "ocadEmpenhado": 171591.11,
-    "ocadLiquidado": 153089.39,
+    "ocadLiquidado": 153823.43,
     "ocadPago": 145059.7,
-    "ocadDisponivel": 195629.84
+    "ocadDisponivel": 194895.8
   },
   {
     "ano": 2026,
@@ -5749,19 +5749,19 @@
         "dotacaoInicial": 529000,
         "ocadInicial": 190440,
         "ocadAtualizado": 154440,
-        "ocadEmpenhado": 130180.95,
-        "ocadLiquidado": 116509.8,
-        "ocadPago": 110094.06,
-        "ocadDisponivel": 37930.2
+        "ocadEmpenhado": 130504.95,
+        "ocadLiquidado": 118669.8,
+        "ocadPago": 116087.61,
+        "ocadDisponivel": 35770.2
       }
     ],
     "dotacaoInicial": 529000,
     "ocadInicial": 190440,
     "ocadAtualizado": 154440,
-    "ocadEmpenhado": 130180.95,
-    "ocadLiquidado": 116509.8,
-    "ocadPago": 110094.06,
-    "ocadDisponivel": 37930.2
+    "ocadEmpenhado": 130504.95,
+    "ocadLiquidado": 118669.8,
+    "ocadPago": 116087.61,
+    "ocadDisponivel": 35770.2
   },
   {
     "ano": 2026,
@@ -5861,7 +5861,7 @@
         "ocadAtualizado": 588274.78,
         "ocadEmpenhado": 235085.52,
         "ocadLiquidado": 171707.21,
-        "ocadPago": 155158.35,
+        "ocadPago": 163243.65,
         "ocadDisponivel": 416567.57
       }
     ],
@@ -5870,7 +5870,7 @@
     "ocadAtualizado": 1057695.03,
     "ocadEmpenhado": 290669.77,
     "ocadLiquidado": 183996.12,
-    "ocadPago": 167447.26,
+    "ocadPago": 175532.56,
     "ocadDisponivel": 873698.91
   },
   {
@@ -6001,20 +6001,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 900000,
         "ocadInicial": 324000,
-        "ocadAtualizado": 640248.25,
+        "ocadAtualizado": 604248.25,
         "ocadEmpenhado": 525186.19,
         "ocadLiquidado": 525186.19,
         "ocadPago": 525186.19,
-        "ocadDisponivel": 115062.06
+        "ocadDisponivel": 79062.06
       }
     ],
     "dotacaoInicial": 900000,
     "ocadInicial": 324000,
-    "ocadAtualizado": 640248.25,
+    "ocadAtualizado": 604248.25,
     "ocadEmpenhado": 525186.19,
     "ocadLiquidado": 525186.19,
     "ocadPago": 525186.19,
-    "ocadDisponivel": 115062.06
+    "ocadDisponivel": 79062.06
   },
   {
     "ano": 2026,
@@ -6034,20 +6034,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 4000000,
         "ocadInicial": 1440000,
-        "ocadAtualizado": 1332000,
+        "ocadAtualizado": 1368000,
         "ocadEmpenhado": 1329956.67,
         "ocadLiquidado": 679660.85,
         "ocadPago": 227101.88,
-        "ocadDisponivel": 652339.15
+        "ocadDisponivel": 688339.15
       }
     ],
     "dotacaoInicial": 4000000,
     "ocadInicial": 1440000,
-    "ocadAtualizado": 1332000,
+    "ocadAtualizado": 1368000,
     "ocadEmpenhado": 1329956.67,
     "ocadLiquidado": 679660.85,
     "ocadPago": 227101.88,
-    "ocadDisponivel": 652339.15
+    "ocadDisponivel": 688339.15
   },
   {
     "ano": 2026,
@@ -6101,10 +6101,10 @@
         "dotacaoInicial": 2804000,
         "ocadInicial": 1009440,
         "ocadAtualizado": 1385140.69,
-        "ocadEmpenhado": 1341791.75,
-        "ocadLiquidado": 1276728.1,
+        "ocadEmpenhado": 1342256.14,
+        "ocadLiquidado": 1279515.93,
         "ocadPago": 1217215.52,
-        "ocadDisponivel": 108412.59
+        "ocadDisponivel": 105624.76
       },
       {
         "codigo": "15010700",
@@ -6143,10 +6143,10 @@
     "dotacaoInicial": 2954000,
     "ocadInicial": 1063440,
     "ocadAtualizado": 1450325.29,
-    "ocadEmpenhado": 1357271.75,
-    "ocadLiquidado": 1289856.15,
+    "ocadEmpenhado": 1357736.14,
+    "ocadLiquidado": 1292643.98,
     "ocadPago": 1230343.57,
-    "ocadDisponivel": 160469.14
+    "ocadDisponivel": 157681.31
   },
   {
     "ano": 2026,
@@ -6166,20 +6166,20 @@
         "nome": "RECURSOS PRÓPRIOS DO TESOURO",
         "dotacaoInicial": 3557000,
         "ocadInicial": 1280520,
-        "ocadAtualizado": 1229403.06,
-        "ocadEmpenhado": 1217714.4,
-        "ocadLiquidado": 1100057.03,
-        "ocadPago": 1068867.94,
-        "ocadDisponivel": 129346.03
+        "ocadAtualizado": 1221843.06,
+        "ocadEmpenhado": 1214343.63,
+        "ocadLiquidado": 1101792.97,
+        "ocadPago": 1086229.14,
+        "ocadDisponivel": 120050.09
       }
     ],
     "dotacaoInicial": 3557000,
     "ocadInicial": 1280520,
-    "ocadAtualizado": 1229403.06,
-    "ocadEmpenhado": 1217714.4,
-    "ocadLiquidado": 1100057.03,
-    "ocadPago": 1068867.94,
-    "ocadDisponivel": 129346.03
+    "ocadAtualizado": 1221843.06,
+    "ocadEmpenhado": 1214343.63,
+    "ocadLiquidado": 1101792.97,
+    "ocadPago": 1086229.14,
+    "ocadDisponivel": 120050.09
   },
   {
     "ano": 2026,
@@ -6268,7 +6268,7 @@
         "ocadAtualizado": 38441.04,
         "ocadEmpenhado": 38441.04,
         "ocadLiquidado": 35115.84,
-        "ocadPago": 28360.82,
+        "ocadPago": 35115.84,
         "ocadDisponivel": 3325.2
       }
     ],
@@ -6277,7 +6277,7 @@
     "ocadAtualizado": 38441.04,
     "ocadEmpenhado": 38441.04,
     "ocadLiquidado": 35115.84,
-    "ocadPago": 28360.82,
+    "ocadPago": 35115.84,
     "ocadDisponivel": 3325.2
   },
   {
@@ -6334,7 +6334,7 @@
         "ocadAtualizado": 729393.71,
         "ocadEmpenhado": 729126.38,
         "ocadLiquidado": 701351.68,
-        "ocadPago": 639536.27,
+        "ocadPago": 669898.78,
         "ocadDisponivel": 28042.03
       },
       {
@@ -6354,7 +6354,7 @@
     "ocadAtualizado": 730593.71,
     "ocadEmpenhado": 730326.38,
     "ocadLiquidado": 701951.67,
-    "ocadPago": 640136.27,
+    "ocadPago": 670498.78,
     "ocadDisponivel": 28642.04
   }
 ]
